@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "source": "Δημόσιες πηγές (Δήμοι, σύλλογοι, ανοιχτά δεδομένα) — με δικά μας λόγια και σύνδεσμο προς την πηγή",
  "items": [
   {
@@ -492,6 +492,27 @@
    "h": []
   },
   {
+   "id": "politis-irakleio-20261201",
+   "c": "politis",
+   "s": "2026-12-01T18:00",
+   "lat": 35.33883,
+   "lng": 25.13338,
+   "t": "Ενημερωτική εκδήλωση για την κρητική διατροφή και τα χρόνια νοσήματα",
+   "v": "Ηράκλειο",
+   "d": "Δήμος Ηρακλείου",
+   "pe": "Ηράκλειο",
+   "p": "Κρήτη",
+   "o": "Ιατρική Σχολή Πανεπιστημίου Κρήτης με την Περιφέρεια Κρήτης",
+   "src": [
+    "https://www.crete.gov.gr/ekdilosi-me-thema-kritiki-diatrofi-amp-chronia-nosimata-tin-triti-1i-dekemvrioy-sto-irakleio-sto-plaisio-ton-draseon-kriti-eyropaiki-perifereia-gastronomias-2026/"
+   ],
+   "st": "ok",
+   "by": "auto",
+   "add": "2026-11-29",
+   "chk": "2026-11-29",
+   "h": []
+  },
+  {
    "id": "ethima-volos-20261201",
    "c": "ethima",
    "s": "2026-12-01T19:00",
@@ -510,6 +531,27 @@
    "by": "auto",
    "add": "2026-11-26",
    "chk": "2026-11-26",
+   "h": []
+  },
+  {
+   "id": "politis-chania-20261202",
+   "c": "politis",
+   "s": "2026-12-02T19:00",
+   "lat": 35.51182,
+   "lng": 24.01902,
+   "t": "Παρουσίαση βιβλίου για τα γράμματα στον Άγιο Βασίλη στη Δημοτική Βιβλιοθήκη",
+   "v": "Χανιά",
+   "d": "Δήμος Χανίων",
+   "pe": "Χανιά",
+   "p": "Κρήτη",
+   "o": "Δήμος Χανίων",
+   "src": [
+    "https://www.chania.gr/enimerosi/chaniamas-me-dekades-ekdiloseis-giortazoun-ta-christougenna-kai-tin-protochronia-ta-chania-to-eortastiko-programma-tou-dimou-chanion/"
+   ],
+   "st": "ok",
+   "by": "org",
+   "add": "2026-11-29",
+   "chk": "2026-11-29",
    "h": []
   },
   {
@@ -747,6 +789,28 @@
    "h": []
   },
   {
+   "id": "festival-chania-20261211",
+   "c": "festival",
+   "s": "2026-12-11",
+   "lat": 35.51311,
+   "lng": 24.01762,
+   "t": "Χριστουγεννιάτικο Πάρκο με περίπτερα στην Πλατεία 1866",
+   "v": "Χανιά",
+   "d": "Δήμος Χανίων",
+   "pe": "Χανιά",
+   "p": "Κρήτη",
+   "o": "Δήμος Χανίων",
+   "e": "2027-01-06",
+   "src": [
+    "https://www.chania.gr/enimerosi/chaniamas-me-dekades-ekdiloseis-giortazoun-ta-christougenna-kai-tin-protochronia-ta-chania-to-eortastiko-programma-tou-dimou-chanion/"
+   ],
+   "st": "ok",
+   "by": "org",
+   "add": "2026-11-29",
+   "chk": "2026-11-29",
+   "h": []
+  },
+  {
    "id": "theatro-volos-20261211",
    "c": "theatro",
    "s": "2026-12-11T20:00",
@@ -940,6 +1004,27 @@
    "h": []
   },
   {
+   "id": "paidikes-chania-20261219",
+   "c": "paidikes",
+   "s": "2026-12-19T11:30",
+   "lat": 35.51219,
+   "lng": 24.02419,
+   "t": "Θεατρικό εργαστήρι για παιδιά στην Παιδική Βιβλιοθήκη του Δημοτικού Κήπου",
+   "v": "Χανιά",
+   "d": "Δήμος Χανίων",
+   "pe": "Χανιά",
+   "p": "Κρήτη",
+   "o": "Δήμος Χανίων",
+   "src": [
+    "https://www.chania.gr/enimerosi/chaniamas-me-dekades-ekdiloseis-giortazoun-ta-christougenna-kai-tin-protochronia-ta-chania-to-eortastiko-programma-tou-dimou-chanion/"
+   ],
+   "st": "ok",
+   "by": "org",
+   "add": "2026-11-29",
+   "chk": "2026-11-29",
+   "h": []
+  },
+  {
    "id": "politis-kalampaka-20261219",
    "c": "politis",
    "s": "2026-12-19T20:00",
@@ -1085,6 +1170,27 @@
    "by": "auto",
    "add": "2026-11-19",
    "chk": "2026-11-19",
+   "h": []
+  },
+  {
+   "id": "paidikes-souda-20261229",
+   "c": "paidikes",
+   "s": "2026-12-29T11:00",
+   "lat": 35.48825,
+   "lng": 24.07397,
+   "t": "Θεατρικό εργαστήρι για παιδιά στην Παιδική Βιβλιοθήκη Σούδας",
+   "v": "Σούδα",
+   "d": "Δήμος Χανίων",
+   "pe": "Χανιά",
+   "p": "Κρήτη",
+   "o": "Δήμος Χανίων",
+   "src": [
+    "https://www.chania.gr/enimerosi/chaniamas-me-dekades-ekdiloseis-giortazoun-ta-christougenna-kai-tin-protochronia-ta-chania-to-eortastiko-programma-tou-dimou-chanion/"
+   ],
+   "st": "ok",
+   "by": "org",
+   "add": "2026-11-29",
+   "chk": "2026-11-29",
    "h": []
   },
   {
