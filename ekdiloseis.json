@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "source": "Δημόσιες πηγές (Δήμοι, σύλλογοι, ανοιχτά δεδομένα) — με δικά μας λόγια και σύνδεσμο προς την πηγή",
  "items": [
   {
@@ -69,48 +69,6 @@
    "h": []
   },
   {
-   "id": "synavl-patra-20261130",
-   "c": "synavl",
-   "s": "2026-11-30",
-   "lat": 38.2462,
-   "lng": 21.7351,
-   "t": "Μουσική σύμπραξη φιλαρμονικής από τη Μάλτα με τη Φιλαρμονική του Ωδείου Πατρών",
-   "v": "Πάτρα",
-   "d": "Δήμος Πατρέων",
-   "pe": "Αχαΐα",
-   "p": "Δυτική Ελλάδα",
-   "o": "Δήμος Πατρέων",
-   "src": [
-    "https://e-patras.gr/el/pera-apo-tis-aktes-tin-deytera-30-noembrioy-i-moysiki-sympraxi-tis-socjeta-filarmonika-l-unjoni-apo"
-   ],
-   "st": "ok",
-   "by": "auto",
-   "add": "2026-11-27",
-   "chk": "2026-11-27",
-   "h": []
-  },
-  {
-   "id": "politis-chalkida-20261130",
-   "c": "politis",
-   "s": "2026-11-30T18:30",
-   "lat": 38.4636,
-   "lng": 23.5994,
-   "t": "Προβολή ντοκιμαντέρ «TACK» και συζήτηση για την πρόληψη της έμφυλης βίας στη Χαλκίδα",
-   "v": "Χαλκίδα",
-   "d": "Δήμος Χαλκιδέων",
-   "pe": "Εύβοια",
-   "p": "Στερεά Ελλάδα",
-   "o": "Συμβουλευτικό Κέντρο Γυναικών Δήμου Χαλκιδέων",
-   "src": [
-    "https://dimoschalkideon.gr/%f0%9f%93%a3o-dimos-chalkideon-tima-tin-pagkosmia-imera-gia-tin-exaleipsi-tis-vias-kata-ton-gynaikon-me-tin-provoli-tou-ntokimanter-tack/"
-   ],
-   "st": "ok",
-   "by": "auto",
-   "add": "2026-11-26",
-   "chk": "2026-11-26",
-   "h": []
-  },
-  {
    "id": "paidikes-volos-20261201",
    "c": "paidikes",
    "s": "2026-12-01",
@@ -130,27 +88,6 @@
    "by": "auto",
    "add": "2026-11-26",
    "chk": "2026-11-26",
-   "h": []
-  },
-  {
-   "id": "politis-irakleio-20261201",
-   "c": "politis",
-   "s": "2026-12-01T18:00",
-   "lat": 35.33883,
-   "lng": 25.13338,
-   "t": "Ενημερωτική εκδήλωση για την κρητική διατροφή και τα χρόνια νοσήματα",
-   "v": "Ηράκλειο",
-   "d": "Δήμος Ηρακλείου",
-   "pe": "Ηράκλειο",
-   "p": "Κρήτη",
-   "o": "Ιατρική Σχολή Πανεπιστημίου Κρήτης με την Περιφέρεια Κρήτης",
-   "src": [
-    "https://www.crete.gov.gr/ekdilosi-me-thema-kritiki-diatrofi-amp-chronia-nosimata-tin-triti-1i-dekemvrioy-sto-irakleio-sto-plaisio-ton-draseon-kriti-eyropaiki-perifereia-gastronomias-2026/"
-   ],
-   "st": "ok",
-   "by": "auto",
-   "add": "2026-11-29",
-   "chk": "2026-11-29",
    "h": []
   },
   {
