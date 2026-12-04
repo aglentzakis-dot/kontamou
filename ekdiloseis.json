@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "source": "Δημόσιες πηγές (Δήμοι, σύλλογοι, ανοιχτά δεδομένα) — με δικά μας λόγια και σύνδεσμο προς την πηγή",
  "items": [
   {
@@ -431,6 +431,28 @@
    "h": []
   },
   {
+   "id": "agores-kalamata-20261209",
+   "c": "agores",
+   "s": "2026-12-09",
+   "lat": 37.0407,
+   "lng": 22.1121,
+   "t": "«Πλατεία των Ευχών»: γιορτινή αγορά και χώρος για οικογένειες στην Κεντρική Πλατεία",
+   "v": "Καλαμάτα",
+   "d": "Δήμος Καλαμάτας",
+   "pe": "Μεσσηνία",
+   "p": "Πελοπόννησος",
+   "o": "Δήμος Καλαμάτας",
+   "e": "2027-01-07",
+   "src": [
+    "https://www.kalamata.gr/el/enimerosi/nea/30551-xristougenna-stin-kalamata-se-eortastikous-rythmous-mpainoun-i-poli-kai-oi-koinotites/"
+   ],
+   "st": "ok",
+   "by": "auto",
+   "add": "2026-12-04",
+   "chk": "2026-12-04",
+   "h": []
+  },
+  {
    "id": "synavl-livadeia-20261209",
    "c": "synavl",
    "s": "2026-12-09T20:00",
@@ -513,6 +535,27 @@
    "by": "org",
    "add": "2026-11-29",
    "chk": "2026-11-29",
+   "h": []
+  },
+  {
+   "id": "ethima-kalamata-20261211",
+   "c": "ethima",
+   "s": "2026-12-11T18:30",
+   "lat": 37.0407,
+   "lng": 22.1121,
+   "t": "Φωταγώγηση δέντρου στη γειτονιά της οδού Τροίας, στο Πάρκο Τσέπης",
+   "v": "Καλαμάτα",
+   "d": "Δήμος Καλαμάτας",
+   "pe": "Μεσσηνία",
+   "p": "Πελοπόννησος",
+   "o": "Πολιτιστικός Σύλλογος «Η Παλιά μας Γειτονιά»",
+   "src": [
+    "https://www.kalamata.gr/el/enimerosi/nea/30551-xristougenna-stin-kalamata-se-eortastikous-rythmous-mpainoun-i-poli-kai-oi-koinotites/"
+   ],
+   "st": "ok",
+   "by": "auto",
+   "add": "2026-12-04",
+   "chk": "2026-12-04",
    "h": []
   },
   {
@@ -602,6 +645,27 @@
    "h": []
   },
   {
+   "id": "theatro-kalamata-20261212",
+   "c": "theatro",
+   "s": "2026-12-12T16:30",
+   "lat": 37.0407,
+   "lng": 22.1121,
+   "t": "Μουσικοθεατρική παράσταση «Το Πολικό Εξπρές» για οικογένειες στο Πάρκο Σιδηροδρόμων",
+   "v": "Καλαμάτα",
+   "d": "Δήμος Καλαμάτας",
+   "pe": "Μεσσηνία",
+   "p": "Πελοπόννησος",
+   "o": "Μουσικό Σχολείο Καλαμάτας",
+   "src": [
+    "https://www.kalamata.gr/el/enimerosi/nea/30551-xristougenna-stin-kalamata-se-eortastikous-rythmous-mpainoun-i-poli-kai-oi-koinotites/"
+   ],
+   "st": "ok",
+   "by": "auto",
+   "add": "2026-12-04",
+   "chk": "2026-12-04",
+   "h": []
+  },
+  {
    "id": "ethima-domokos-20261212",
    "c": "ethima",
    "s": "2026-12-12T18:00",
@@ -666,6 +730,27 @@
    "h": []
   },
   {
+   "id": "synavl-kalamata-20261213",
+   "c": "synavl",
+   "s": "2026-12-13T12:00",
+   "lat": 37.0407,
+   "lng": 22.1121,
+   "t": "Συναυλία αποφοίτων του Δημοτικού Ωδείου στο Μέγαρο Χορού",
+   "v": "Καλαμάτα",
+   "d": "Δήμος Καλαμάτας",
+   "pe": "Μεσσηνία",
+   "p": "Πελοπόννησος",
+   "o": "Δημοτικό Ωδείο Καλαμάτας",
+   "src": [
+    "https://www.kalamata.gr/el/enimerosi/nea/30551-xristougenna-stin-kalamata-se-eortastikous-rythmous-mpainoun-i-poli-kai-oi-koinotites/"
+   ],
+   "st": "ok",
+   "by": "auto",
+   "add": "2026-12-04",
+   "chk": "2026-12-04",
+   "h": []
+  },
+  {
    "id": "synavl-thessaloniki-20261213",
    "c": "synavl",
    "s": "2026-12-13T12:00",
@@ -684,6 +769,48 @@
    "by": "org",
    "add": "2026-12-01",
    "chk": "2026-12-01",
+   "h": []
+  },
+  {
+   "id": "ethima-androusa-20261213",
+   "c": "ethima",
+   "s": "2026-12-13T18:30",
+   "lat": 37.11,
+   "lng": 21.94333,
+   "t": "Φωταγώγηση χριστουγεννιάτικου δέντρου στην πλατεία της Ανδρούσας",
+   "v": "Ανδρούσα",
+   "d": "Δήμος Μεσσήνης",
+   "pe": "Μεσσηνία",
+   "p": "Πελοπόννησος",
+   "o": "Πολιτιστικός Σύλλογος «Αλέξανδρος Κουμουνδούρος»",
+   "src": [
+    "https://messini.gr/dimos-messinis-eortastiko-programma-ekdiloseon"
+   ],
+   "st": "ok",
+   "by": "auto",
+   "add": "2026-12-04",
+   "chk": "2026-12-04",
+   "h": []
+  },
+  {
+   "id": "synavl-kalamata-20261213-2",
+   "c": "synavl",
+   "s": "2026-12-13T19:00",
+   "lat": 37.0407,
+   "lng": 22.1121,
+   "t": "Συναυλία συνόλων και χορωδιών του Δημοτικού Ωδείου στο Μέγαρο Χορού",
+   "v": "Καλαμάτα",
+   "d": "Δήμος Καλαμάτας",
+   "pe": "Μεσσηνία",
+   "p": "Πελοπόννησος",
+   "o": "Δημοτικό Ωδείο Καλαμάτας",
+   "src": [
+    "https://www.kalamata.gr/el/enimerosi/nea/30551-xristougenna-stin-kalamata-se-eortastikous-rythmous-mpainoun-i-poli-kai-oi-koinotites/"
+   ],
+   "st": "ok",
+   "by": "auto",
+   "add": "2026-12-04",
+   "chk": "2026-12-04",
    "h": []
   },
   {
@@ -789,6 +916,50 @@
    "by": "org",
    "add": "2026-12-03",
    "chk": "2026-12-03",
+   "h": []
+  },
+  {
+   "id": "politis-kalamata-20261216",
+   "c": "politis",
+   "s": "2026-12-16T17:00",
+   "lat": 37.0407,
+   "lng": 22.1121,
+   "t": "Ανοιχτά μαθήματα χορού με γιορτινή διάθεση στο Μέγαρο Χορού",
+   "v": "Καλαμάτα",
+   "d": "Δήμος Καλαμάτας",
+   "pe": "Μεσσηνία",
+   "p": "Πελοπόννησος",
+   "o": "Δήμος Καλαμάτας",
+   "e": "2026-12-23",
+   "src": [
+    "https://www.kalamata.gr/el/enimerosi/nea/30551-xristougenna-stin-kalamata-se-eortastikous-rythmous-mpainoun-i-poli-kai-oi-koinotites/"
+   ],
+   "st": "ok",
+   "by": "auto",
+   "add": "2026-12-04",
+   "chk": "2026-12-04",
+   "h": []
+  },
+  {
+   "id": "ektheseis-kalamata-20261217",
+   "c": "ektheseis",
+   "s": "2026-12-17T19:30",
+   "lat": 37.0407,
+   "lng": 22.1121,
+   "t": "Χριστουγεννιάτικη έκθεση εικαστικών στο Μέγαρο Χορού",
+   "v": "Καλαμάτα",
+   "d": "Δήμος Καλαμάτας",
+   "pe": "Μεσσηνία",
+   "p": "Πελοπόννησος",
+   "o": "Κ.Ε. ΦΑΡΙΣ",
+   "e": "2026-12-30",
+   "src": [
+    "https://www.kalamata.gr/el/enimerosi/nea/30551-xristougenna-stin-kalamata-se-eortastikous-rythmous-mpainoun-i-poli-kai-oi-koinotites/"
+   ],
+   "st": "ok",
+   "by": "auto",
+   "add": "2026-12-04",
+   "chk": "2026-12-04",
    "h": []
   },
   {
@@ -1130,6 +1301,69 @@
    "h": []
   },
   {
+   "id": "synavl-kalamata-20261223",
+   "c": "synavl",
+   "s": "2026-12-23T12:00",
+   "lat": 37.0407,
+   "lng": 22.1121,
+   "t": "Παιδική χορωδία με χριστουγεννιάτικα τραγούδια στην Κεντρική Πλατεία",
+   "v": "Καλαμάτα",
+   "d": "Δήμος Καλαμάτας",
+   "pe": "Μεσσηνία",
+   "p": "Πελοπόννησος",
+   "o": "Καλλιτεχνικό Στέκι Καλαμάτας",
+   "src": [
+    "https://www.kalamata.gr/el/enimerosi/nea/30551-xristougenna-stin-kalamata-se-eortastikous-rythmous-mpainoun-i-poli-kai-oi-koinotites/"
+   ],
+   "st": "ok",
+   "by": "auto",
+   "add": "2026-12-04",
+   "chk": "2026-12-04",
+   "h": []
+  },
+  {
+   "id": "paidikes-kalamata-20261223",
+   "c": "paidikes",
+   "s": "2026-12-23T17:00",
+   "lat": 37.0407,
+   "lng": 22.1121,
+   "t": "Πρεμιέρα οικογενειακής παράστασης του ΔΗΠΕΘΕ Καλαμάτας στο Μέγαρο Χορού",
+   "v": "Καλαμάτα",
+   "d": "Δήμος Καλαμάτας",
+   "pe": "Μεσσηνία",
+   "p": "Πελοπόννησος",
+   "o": "ΔΗ.ΠΕ.ΘΕ. Καλαμάτας",
+   "src": [
+    "https://www.kalamata.gr/el/enimerosi/nea/30551-xristougenna-stin-kalamata-se-eortastikous-rythmous-mpainoun-i-poli-kai-oi-koinotites/"
+   ],
+   "st": "ok",
+   "by": "auto",
+   "add": "2026-12-04",
+   "chk": "2026-12-04",
+   "h": []
+  },
+  {
+   "id": "paidikes-kalamata-20261224",
+   "c": "paidikes",
+   "s": "2026-12-24T12:00",
+   "lat": 37.0407,
+   "lng": 22.1121,
+   "t": "Κουκλοθέατρο με χριστουγεννιάτικη ιστορία στην Κεντρική Πλατεία",
+   "v": "Καλαμάτα",
+   "d": "Δήμος Καλαμάτας",
+   "pe": "Μεσσηνία",
+   "p": "Πελοπόννησος",
+   "o": "Αυτοσχέδια Σκηνή",
+   "src": [
+    "https://www.kalamata.gr/el/enimerosi/nea/30551-xristougenna-stin-kalamata-se-eortastikous-rythmous-mpainoun-i-poli-kai-oi-koinotites/"
+   ],
+   "st": "ok",
+   "by": "auto",
+   "add": "2026-12-04",
+   "chk": "2026-12-04",
+   "h": []
+  },
+  {
    "id": "synavl-drama-20261225",
    "c": "synavl",
    "s": "2026-12-25T19:00",
@@ -1256,6 +1490,27 @@
    "h": []
   },
   {
+   "id": "ethima-kalamata-20261231",
+   "c": "ethima",
+   "s": "2026-12-31T13:00",
+   "lat": 37.0407,
+   "lng": 22.1121,
+   "t": "Πρωτοχρονιάτικη γιορτή στον Σιδηροδρομικό Σταθμό Καλαμάτας",
+   "v": "Καλαμάτα",
+   "d": "Δήμος Καλαμάτας",
+   "pe": "Μεσσηνία",
+   "p": "Πελοπόννησος",
+   "o": "Σύλλογος Φίλων του Σιδηροδρόμου Μεσσηνίας",
+   "src": [
+    "https://www.kalamata.gr/el/enimerosi/nea/30551-xristougenna-stin-kalamata-se-eortastikous-rythmous-mpainoun-i-poli-kai-oi-koinotites/"
+   ],
+   "st": "ok",
+   "by": "auto",
+   "add": "2026-12-04",
+   "chk": "2026-12-04",
+   "h": []
+  },
+  {
    "id": "synavl-trikala-20261231",
    "c": "synavl",
    "s": "2026-12-31T17:30",
@@ -1274,6 +1529,27 @@
    "by": "auto",
    "add": "2026-11-19",
    "chk": "2026-11-19",
+   "h": []
+  },
+  {
+   "id": "synavl-kalamata-20261231",
+   "c": "synavl",
+   "s": "2026-12-31T22:00",
+   "lat": 37.0407,
+   "lng": 22.1121,
+   "t": "Παραμονή Πρωτοχρονιάς: συναυλία στην Κεντρική Πλατεία",
+   "v": "Καλαμάτα",
+   "d": "Δήμος Καλαμάτας",
+   "pe": "Μεσσηνία",
+   "p": "Πελοπόννησος",
+   "o": "Καλλιτεχνικό Στέκι Καλαμάτας",
+   "src": [
+    "https://www.kalamata.gr/el/enimerosi/nea/30551-xristougenna-stin-kalamata-se-eortastikous-rythmous-mpainoun-i-poli-kai-oi-koinotites/"
+   ],
+   "st": "ok",
+   "by": "auto",
+   "add": "2026-12-04",
+   "chk": "2026-12-04",
    "h": []
   },
   {
@@ -1362,6 +1638,27 @@
    "h": []
   },
   {
+   "id": "ethima-kalamata-20270103",
+   "c": "ethima",
+   "s": "2027-01-03T13:00",
+   "lat": 37.0407,
+   "lng": 22.1121,
+   "t": "Κοπή βασιλόπιτας στην Πλατεία των Ευχών",
+   "v": "Καλαμάτα",
+   "d": "Δήμος Καλαμάτας",
+   "pe": "Μεσσηνία",
+   "p": "Πελοπόννησος",
+   "o": "Δήμος Καλαμάτας",
+   "src": [
+    "https://www.kalamata.gr/el/enimerosi/nea/30551-xristougenna-stin-kalamata-se-eortastikous-rythmous-mpainoun-i-poli-kai-oi-koinotites/"
+   ],
+   "st": "ok",
+   "by": "auto",
+   "add": "2026-12-04",
+   "chk": "2026-12-04",
+   "h": []
+  },
+  {
    "id": "paidikes-drama-20270103",
    "c": "paidikes",
    "s": "2027-01-03T19:00",
@@ -1380,6 +1677,27 @@
    "by": "org",
    "add": "2026-12-01",
    "chk": "2026-12-01",
+   "h": []
+  },
+  {
+   "id": "theatro-kalamata-20270103",
+   "c": "theatro",
+   "s": "2027-01-03T20:00",
+   "lat": 37.0407,
+   "lng": 22.1121,
+   "t": "Πρεμιέρα της «Φθινοπωρινής Ιστορίας» από το ΔΗΠΕΘΕ Καλαμάτας στο Μέγαρο Χορού",
+   "v": "Καλαμάτα",
+   "d": "Δήμος Καλαμάτας",
+   "pe": "Μεσσηνία",
+   "p": "Πελοπόννησος",
+   "o": "ΔΗ.ΠΕ.ΘΕ. Καλαμάτας",
+   "src": [
+    "https://www.kalamata.gr/el/enimerosi/nea/30551-xristougenna-stin-kalamata-se-eortastikous-rythmous-mpainoun-i-poli-kai-oi-koinotites/"
+   ],
+   "st": "ok",
+   "by": "auto",
+   "add": "2026-12-04",
+   "chk": "2026-12-04",
    "h": []
   },
   {
@@ -1484,7 +1802,7 @@
    "st": "ok",
    "by": "auto",
    "add": "2026-11-27",
-   "chk": "2026-11-27",
+   "chk": "2026-12-04",
    "h": []
   },
   {

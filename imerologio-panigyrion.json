@@ -238,6 +238,74 @@
    ],
    "o": "Δήμος Δομοκού",
    "last": 2026
+  },
+  "ethima-kalamata-20261211": {
+   "t": "Φωταγώγηση δέντρου στη γειτονιά της οδού Τροίας, στο Πάρκο Τσέπης",
+   "c": "ethima",
+   "v": "Καλαμάτα",
+   "d": "Δήμος Καλαμάτας",
+   "pe": "Μεσσηνία",
+   "p": "Πελοπόννησος",
+   "lat": 37.0407,
+   "lng": 22.1121,
+   "time": "18:30",
+   "rule": "12-11",
+   "src": [
+    "https://www.kalamata.gr/el/enimerosi/nea/30551-xristougenna-stin-kalamata-se-eortastikous-rythmous-mpainoun-i-poli-kai-oi-koinotites/"
+   ],
+   "o": "Πολιτιστικός Σύλλογος «Η Παλιά μας Γειτονιά»",
+   "last": 2026
+  },
+  "ethima-kalamata-20261231": {
+   "t": "Πρωτοχρονιάτικη γιορτή στον Σιδηροδρομικό Σταθμό Καλαμάτας",
+   "c": "ethima",
+   "v": "Καλαμάτα",
+   "d": "Δήμος Καλαμάτας",
+   "pe": "Μεσσηνία",
+   "p": "Πελοπόννησος",
+   "lat": 37.0407,
+   "lng": 22.1121,
+   "time": "13:00",
+   "rule": "12-31",
+   "src": [
+    "https://www.kalamata.gr/el/enimerosi/nea/30551-xristougenna-stin-kalamata-se-eortastikous-rythmous-mpainoun-i-poli-kai-oi-koinotites/"
+   ],
+   "o": "Σύλλογος Φίλων του Σιδηροδρόμου Μεσσηνίας",
+   "last": 2026
+  },
+  "ethima-kalamata-20270103": {
+   "t": "Κοπή βασιλόπιτας στην Πλατεία των Ευχών",
+   "c": "ethima",
+   "v": "Καλαμάτα",
+   "d": "Δήμος Καλαμάτας",
+   "pe": "Μεσσηνία",
+   "p": "Πελοπόννησος",
+   "lat": 37.0407,
+   "lng": 22.1121,
+   "time": "13:00",
+   "rule": "01-03",
+   "src": [
+    "https://www.kalamata.gr/el/enimerosi/nea/30551-xristougenna-stin-kalamata-se-eortastikous-rythmous-mpainoun-i-poli-kai-oi-koinotites/"
+   ],
+   "o": "Δήμος Καλαμάτας",
+   "last": 2027
+  },
+  "ethima-androusa-20261213": {
+   "t": "Φωταγώγηση χριστουγεννιάτικου δέντρου στην πλατεία της Ανδρούσας",
+   "c": "ethima",
+   "v": "Ανδρούσα",
+   "d": "Δήμος Μεσσήνης",
+   "pe": "Μεσσηνία",
+   "p": "Πελοπόννησος",
+   "lat": 37.11,
+   "lng": 21.94333,
+   "time": "18:30",
+   "rule": "12-13",
+   "src": [
+    "https://messini.gr/dimos-messinis-eortastiko-programma-ekdiloseon"
+   ],
+   "o": "Πολιτιστικός Σύλλογος «Αλέξανδρος Κουμουνδούρος»",
+   "last": 2026
   }
  }
 }
