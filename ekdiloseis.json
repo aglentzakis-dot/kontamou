@@ -112,48 +112,6 @@
    "h": []
   },
   {
-   "id": "politis-naousa-20261204",
-   "c": "politis",
-   "s": "2026-12-04T17:00",
-   "lat": 40.63054,
-   "lng": 22.07332,
-   "t": "Φωταγώγηση του δέντρου της πόλης με γιορτή στο Δημοτικό Πάρκο Νάουσας",
-   "v": "Νάουσα",
-   "d": "Δήμος Νάουσας",
-   "pe": "Ημαθία",
-   "p": "Κεντρική Μακεδονία",
-   "o": "Δήμος Ηρωικής Πόλεως Νάουσας",
-   "src": [
-    "https://www.naoussa.gr/news/fotizoume-to-dentro-tis-polis-mas-.-i-naousa-ypodechetai-ta-fetina-christougenna-me-mia-megali-giorti-sto-dimotiko-parko-7987"
-   ],
-   "st": "ok",
-   "by": "org",
-   "add": "2026-12-01",
-   "chk": "2026-12-01",
-   "h": []
-  },
-  {
-   "id": "ethima-atalanti-20261204",
-   "c": "ethima",
-   "s": "2026-12-04T18:00",
-   "lat": 38.6514,
-   "lng": 22.9989,
-   "t": "Η Αταλάντη ανάβει το χριστουγεννιάτικο δέντρο της",
-   "v": "Αταλάντη",
-   "d": "Δήμος Λοκρών",
-   "pe": "Φθιώτιδα",
-   "p": "Στερεά Ελλάδα",
-   "o": "Δήμος Λοκρών",
-   "src": [
-    "https://dimos-lokron.gov.gr/event/fotagogisi-christougenniatikou-dentrou-stin-atalanti-dimou-lokron-tin-paraskevi-4-dekemvriou-2026-stis-1800/"
-   ],
-   "st": "ok",
-   "by": "auto",
-   "add": "2026-11-26",
-   "chk": "2026-11-26",
-   "h": []
-  },
-  {
    "id": "festival-drama-20261204",
    "c": "festival",
    "s": "2026-12-04T18:00",
@@ -166,27 +124,6 @@
    "p": "Ανατολική Μακεδονία και Θράκη",
    "o": "Δήμος Δράμας",
    "e": "2027-01-03",
-   "src": [
-    "https://dimos-dramas.gr/wp-content/uploads/2026/11/oneiroupoli-programma-2026-2027-1.pdf"
-   ],
-   "st": "ok",
-   "by": "org",
-   "add": "2026-12-01",
-   "chk": "2026-12-01",
-   "h": []
-  },
-  {
-   "id": "synavl-drama-20261204",
-   "c": "synavl",
-   "s": "2026-12-04T19:00",
-   "lat": 41.14788,
-   "lng": 24.14565,
-   "t": "Έναρξη Ονειρούπολης με συναυλία της Ελεονώρας Ζουγανέλη",
-   "v": "Δράμα",
-   "d": "Δήμος Δράμας",
-   "pe": "Δράμα",
-   "p": "Ανατολική Μακεδονία και Θράκη",
-   "o": "Δήμος Δράμας",
    "src": [
     "https://dimos-dramas.gr/wp-content/uploads/2026/11/oneiroupoli-programma-2026-2027-1.pdf"
    ],
