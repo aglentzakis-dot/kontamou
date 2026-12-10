@@ -2209,7 +2209,8 @@ L.control.zoom({position:"topright"}).addTo(map);
 // Αν δεν φορτωθεί η βιβλιοθήκη (π.χ. παλιό κινητό χωρίς WebGL), πέφτει στα απλά πλακίδια για να μη μείνει ποτέ χωρίς χάρτη.
 const MAP_STYLE = "https://tiles.openfreemap.org/styles/liberty";
 let baseVec = false;
-try { if (window.maplibregl && L.maplibreGL && maplibregl.supported && maplibregl.supported({failIfMajorPerformanceCaveat:false})){
+const glOk = (() => { try { const c = document.createElement("canvas"); return !!(c.getContext("webgl2") || c.getContext("webgl")); } catch(e){ return false; } })();
+try { if (window.maplibregl && L.maplibreGL && glOk){
   L.maplibreGL({style:MAP_STYLE, attribution:T('<a href="https://openfreemap.org" target="_blank" rel="noopener noreferrer">OpenFreeMap</a> · <a href="https://www.openmaptiles.org/" target="_blank" rel="noopener noreferrer">© OpenMapTiles</a> · <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© συντελεστές OpenStreetMap</a>')}).addTo(map); baseVec = true; } } catch(e){ baseVec = false; }
 if (!baseVec) L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:T('<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© συντελεστές OpenStreetMap</a>')}).addTo(map);
 map.attributionControl.setPrefix(false);
