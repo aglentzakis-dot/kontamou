@@ -9,9 +9,9 @@
 <head>
 <meta charset="utf-8">
 <script src="plaisio.js"></script>
-<script src="metafora-rythmisi.js?v=1.88"></script>
-<script src="metafora-lipsi.js?v=1.88"></script>
-<script src="koino/glenread-apostoli.js?v=1.88"></script>
+<script src="metafora-rythmisi.js?v=1.89"></script>
+<script src="metafora-lipsi.js?v=1.89"></script>
+<script src="koino/glenread-apostoli.js?v=1.89"></script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Κοντά μου</title>
 <script>
@@ -21,7 +21,7 @@ var en=l!=="el";if(en)document.write('<script src="lang-en.js"><\/script>');
 document.write('<script src="othoni-enarxis.js" data-eikona="othoni-enarxis.webp" data-titlos="'+(en?"Near Me":"Κοντά μου")+'" data-ypotitlos="'+(en?"Everything you need, right next to you.":"Ό,τι χρειάζεσαι, δίπλα σου.")+'" data-xroma-keimenou="#17324D"><\/script>')})();</script>
 <meta name="description" content="Οι μάστορες της γειτονιάς σου και όσοι ζητούν δουλειά, σε έναν χάρτη.">
 <meta name="theme-color" content="#17324D">
-<meta name="app-version" content="1.88">
+<meta name="app-version" content="1.89">
 <meta name="author" content="Ανδρέας Μ. Γλεντζάκης">
 <meta name="copyright" content="© 2026 Ανδρέας Μ. Γλεντζάκης. Με επιφύλαξη παντός δικαιώματος.">
 <link rel="manifest" href="manifest.json">
@@ -713,7 +713,7 @@ function langSheet(){
   $("lsClose").onclick = closeModal;
 }
 "use strict";
-const VERSION = "1.85";
+const VERSION = "1.89";
 const RULES_VER = "1.46";            // η έκδοση των κανόνων της βάσης που χρειάζεται αυτή η εφαρμογή
 document.getElementById("ver").textContent = T("έκδ. ") + VERSION + T(" · δοκιμαστική");
 const CATS_D = [{id: "general", g: T("Γενικές εργασίες και επισκευές")}, {id: "electric", g: T("Ηλεκτρολογικά και ενέργεια")}, {id: "plumb", g: T("Υδραυλικά, θέρμανση και αέριο")}, {id: "cool", g: T("Κλιματισμός και ψύξη")}, {id: "paint", g: T("Βαφές και γυψοσανίδες")}, {id: "metal", g: T("Σιδηρικά, κουφώματα και πόρτες")}, {id: "wood", g: T("Ξύλο, έπιπλα και δάπεδα")}, {id: "tile", g: T("Οικοδομικά, πλακάκια και πέτρα")}, {id: "roof", g: T("Στέγες, μονώσεις και στεγανώσεις")}, {id: "clean", g: T("Καθαρισμοί, κήποι και απεντομώσεις")}, {id: "tech", g: T("Συσκευές, δίκτυα και ασφάλεια")}, {id: "auto", g: T("Αυτοκίνητα")}];
@@ -2208,10 +2208,16 @@ L.control.zoom({position:"topright"}).addTo(map);
 // ΟΧΙ οι διακομιστές πλακιδίων του OpenStreetMap: οι όροι τους απαγορεύουν τη βαριά χρήση από εφαρμογές.
 // Αν δεν φορτωθεί η βιβλιοθήκη (π.χ. παλιό κινητό χωρίς WebGL), πέφτει στα απλά πλακίδια για να μη μείνει ποτέ χωρίς χάρτη.
 const MAP_STYLE = "https://tiles.openfreemap.org/styles/liberty";
-let baseVec = false;
+let baseVec = false, baseLayerGL = null;
 const glOk = (() => { try { const c = document.createElement("canvas"); return !!(c.getContext("webgl2") || c.getContext("webgl")); } catch(e){ return false; } })();
 try { if (window.maplibregl && L.maplibreGL && glOk){
-  L.maplibreGL({style:MAP_STYLE, attribution:T('<a href="https://openfreemap.org" target="_blank" rel="noopener noreferrer">OpenFreeMap</a> · <a href="https://www.openmaptiles.org/" target="_blank" rel="noopener noreferrer">© OpenMapTiles</a> · <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© συντελεστές OpenStreetMap</a>')}).addTo(map); baseVec = true; } } catch(e){ baseVec = false; }
+  baseLayerGL = L.maplibreGL({style:MAP_STYLE, attribution:T('<a href="https://openfreemap.org" target="_blank" rel="noopener noreferrer">OpenFreeMap</a> · <a href="https://www.openmaptiles.org/" target="_blank" rel="noopener noreferrer">© OpenMapTiles</a> · <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© συντελεστές OpenStreetMap</a>')}).addTo(map); baseVec = true;
+  // Ονόματα στον χάρτη ΜΟΝΟ στα ελληνικά (όπου υπάρχουν), όχι διπλά με λατινικούς χαρακτήρες
+  const gl = baseLayerGL && baseLayerGL.getMaplibreMap ? baseLayerGL.getMaplibreMap() : null;
+  const elDone = new Set();
+  if (gl) gl.on("styledata", () => { try { gl.getStyle().layers.forEach(l => { if (l.type === "symbol" && l.layout && l.layout["text-field"] && !elDone.has(l.id)){
+    elDone.add(l.id); gl.setLayoutProperty(l.id, "text-field", ["coalesce", ["get", "name:el"], ["get", "name"]]); } }); } catch(e){} });
+} } catch(e){ baseVec = false; }
 if (!baseVec) L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:T('<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© συντελεστές OpenStreetMap</a>')}).addTo(map);
 map.attributionControl.setPrefix(false);
 function clusterIcon(c){
