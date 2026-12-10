@@ -2202,7 +2202,7 @@ function shrink(file, max=900){
     fr.onerror = bad; fr.readAsDataURL(file);
   });
 }
-const map = L.map("map",{zoomControl:false}).setView([37.975,23.735],12);
+const map = L.map("map",{zoomControl:false, maxZoom:19}).setView([37.975,23.735],12);
 L.control.zoom({position:"topright"}).addTo(map);
 // Χάρτης: διανυσματικά πλακίδια OpenFreeMap (δωρεάν, χωρίς όριο αιτημάτων, επιτρέπεται εμπορική χρήση).
 // ΟΧΙ οι διακομιστές πλακιδίων του OpenStreetMap: οι όροι τους απαγορεύουν τη βαριά χρήση από εφαρμογές.
