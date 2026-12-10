@@ -22,7 +22,7 @@ jobs:
                   pg = b.new_page(viewport=vp); errs = []
                   pg.on("pageerror", lambda e: errs.append(str(e)[:200]))
                   pg.on("console", lambda m: errs.append("κονσόλα: " + m.text[:200]) if m.type == "error" else None)
-                  pg.goto("http://localhost:8777/index.html"); pg.wait_for_timeout(5000)
+                  pg.goto("http://localhost:8777/index.html"); pg.wait_for_timeout(5000); out.write(nm + " πρώτα σφάλματα: " + repr(errs[:6]) + "\n"); out.flush(); print(nm, "ΠΡΩΤΑ", errs[:6], flush=True)
                   pg.evaluate("document.getElementById('start') && (document.getElementById('start').hidden = true); typeof closeModal==='function' && closeModal()")
                   pg.evaluate("map.setView([37.9755,23.7348],15,{animate:false})"); pg.wait_for_timeout(6000)
                   out.write(f"{nm}: διανυσματικός={pg.evaluate('baseVec')} καμβάς={pg.evaluate('document.querySelectorAll(\".maplibregl-canvas, .leaflet-gl-layer canvas, canvas\").length')} πλακίδια={pg.evaluate('document.querySelectorAll(\".leaflet-tile\").length')} απόδοση={pg.evaluate('document.querySelector(\".leaflet-control-attribution\").innerText')}\n")
