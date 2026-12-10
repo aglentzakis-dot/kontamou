@@ -10,7 +10,7 @@ jobs:
           for u in https://cdnjs.cloudflare.com/ajax/libs/maplibre-gl/4.7.1/maplibre-gl.js https://cdnjs.cloudflare.com/ajax/libs/maplibre-gl/4.7.1/maplibre-gl.css https://cdn.jsdelivr.net/npm/@maplibre/maplibre-gl-leaflet@0.1.3/leaflet-maplibre-gl.min.js https://tiles.openfreemap.org/styles/liberty; do echo "$(curl -s -o /dev/null -w '%{http_code}' $u) $u"; done | tee apot.txt
           npm view @maplibre/maplibre-gl-leaflet versions --json | tail -5 >> apot.txt
           npm view maplibre-gl@4 version | tail -2 >> apot.txt
-      - run: pip install playwright==1.48.0 && python -m playwright install --with-deps chromium
+      - run: pip install playwright && python -m playwright install --with-deps chromium
       - run: |
           (python -m http.server 8777 >/dev/null 2>&1 &) ; sleep 2
           cat > t.py <<'PY'
