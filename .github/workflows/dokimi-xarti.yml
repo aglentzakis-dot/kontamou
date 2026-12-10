@@ -1,6 +1,6 @@
 name: dokimi-xarti
 on: {push: {branches: [dokimes-xarti]}, workflow_dispatch: {}}
-permissions: {contents: read}
+permissions: {contents: write}
 jobs:
   t:
     runs-on: ubuntu-latest
@@ -31,6 +31,10 @@ jobs:
                   pg.evaluate("map.setView([40.6403,22.9439],12,{animate:false})"); pg.wait_for_timeout(5000); pg.screenshot(path=f"{nm}-thess.png")
           PY
           python t.py; cat apot.txt
+      - run: |
+          mkdir -p eikones && mv *.png eikones/ && cp apot.txt eikones/
+          git config user.name "dokimi" && git config user.email "dokimi@users.noreply.github.com"
+          git add eikones && git commit -m "Εικόνες δοκιμής χάρτη [skip ci]" && git push
       - uses: actions/upload-artifact@v4
         with:
           name: apotelesmata
