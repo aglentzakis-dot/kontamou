@@ -1,0 +1,40 @@
+name: dokimi-xarti
+on: {push: {branches: [dokimes-xarti]}, workflow_dispatch: {}}
+permissions: {contents: read}
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          for u in https://cdnjs.cloudflare.com/ajax/libs/maplibre-gl/4.7.1/maplibre-gl.js https://cdnjs.cloudflare.com/ajax/libs/maplibre-gl/4.7.1/maplibre-gl.css https://cdn.jsdelivr.net/npm/@maplibre/maplibre-gl-leaflet@0.1.3/leaflet-maplibre-gl.min.js https://tiles.openfreemap.org/styles/liberty; do echo "$(curl -s -o /dev/null -w '%{http_code}' $u) $u"; done | tee apot.txt
+          npm view @maplibre/maplibre-gl-leaflet versions --json | tail -5 >> apot.txt
+          npm view maplibre-gl@4 version | tail -2 >> apot.txt
+      - run: pip install playwright==1.48.0 && python -m playwright install --with-deps chromium
+      - run: |
+          (python -m http.server 8777 >/dev/null 2>&1 &) ; sleep 2
+          cat > t.py <<'PY'
+          from playwright.sync_api import sync_playwright
+          with sync_playwright() as p:
+              b = p.chromium.launch(args=["--use-gl=swiftshader","--enable-unsafe-swiftshader"])
+              out = open("apot.txt","a")
+              for nm, vp in [("kinito", {"width":412,"height":860}), ("ypologistis", {"width":1280,"height":800})]:
+                  pg = b.new_page(viewport=vp); errs = []
+                  pg.on("pageerror", lambda e: errs.append(str(e)[:200]))
+                  pg.on("console", lambda m: errs.append("κονσόλα: " + m.text[:200]) if m.type == "error" else None)
+                  pg.goto("http://localhost:8777/index.html"); pg.wait_for_timeout(5000)
+                  pg.evaluate("document.getElementById('start') && (document.getElementById('start').hidden = true); typeof closeModal==='function' && closeModal()")
+                  pg.evaluate("map.setView([37.9755,23.7348],15,{animate:false})"); pg.wait_for_timeout(6000)
+                  out.write(f"{nm}: διανυσματικός={pg.evaluate('baseVec')} καμβάς={pg.evaluate('document.querySelectorAll(\".maplibregl-canvas, .leaflet-gl-layer canvas, canvas\").length')} πλακίδια={pg.evaluate('document.querySelectorAll(\".leaflet-tile\").length')} απόδοση={pg.evaluate('document.querySelector(\".leaflet-control-attribution\").innerText')}\n")
+                  out.write("σφάλματα: " + repr(errs[:8]) + "\n")
+                  pg.screenshot(path=f"{nm}.png")
+                  pg.evaluate("map.setView([40.6403,22.9439],12,{animate:false})"); pg.wait_for_timeout(5000); pg.screenshot(path=f"{nm}-thess.png")
+          PY
+          python t.py; cat apot.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: apotelesmata
+          retention-days: 3
+          path: |
+            *.png
+            apot.txt
