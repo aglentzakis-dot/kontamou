@@ -714,6 +714,23 @@
    ],
    "o": "Δήμος Θηβαίων",
    "last": 2026
+  },
+  "ethima-kritsa-20261213": {
+   "t": "Άναμμα του χριστουγεννιάτικου δέντρου στην κάτω πλατεία της Κριτσάς, με παιχνίδια για παιδιά και πυροτεχνήματα",
+   "c": "ethima",
+   "v": "Κριτσά",
+   "d": "Δήμος Αγίου Νικολάου",
+   "pe": "Λασίθι",
+   "p": "Κρήτη",
+   "lat": 35.15691,
+   "lng": 25.64561,
+   "time": "18:00",
+   "rule": "12-13",
+   "src": [
+    "https://www.agiosnikolaos.gr/2026/12/10/eortastiko-diimero-stin-kritsa-kantada-sta-sokakia-to-savvato-12-dekemvriou-kai-anamma-tou-christougenniatikou-dentrou-tin-kyriaki-13-dekemvriou-2026/"
+   ],
+   "o": "Δημοτική Κοινότητα Κριτσάς",
+   "last": 2026
   }
  }
 }
