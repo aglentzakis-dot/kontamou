@@ -1326,6 +1326,125 @@
    ],
    "o": "Σύλλογος Ελληνικής Πολιτιστικής Παράδοσης Χαλκίδας «τ' Αλωνάκι»",
    "last": 2026
+  },
+  "ethima-korinthos-20261221": {
+   "t": "Κάλαντα και έθιμα από όλη την Ελλάδα με πολιτιστικούς συλλόγους",
+   "c": "ethima",
+   "v": "Κόρινθος",
+   "d": "Δήμος Κορινθίων",
+   "pe": "Κορινθία",
+   "p": "Πελοπόννησος",
+   "lat": 37.94127,
+   "lng": 22.93353,
+   "time": "18:00",
+   "rule": "12-21",
+   "src": [
+    "https://korinthos.gr/afto-einai-to-programma-ton-christougenniatikon-ekdiloseon-ston-dimo-korinthion/"
+   ],
+   "o": "Δήμος Κορινθίων",
+   "last": 2026
+  },
+  "ethima-korinthos-20261224": {
+   "t": "Παρέλαση ξωτικών με τη Φιλαρμονική και κάλαντα στους πεζόδρομους",
+   "c": "ethima",
+   "v": "Κόρινθος",
+   "d": "Δήμος Κορινθίων",
+   "pe": "Κορινθία",
+   "p": "Πελοπόννησος",
+   "lat": 37.93826,
+   "lng": 22.93246,
+   "time": "11:30",
+   "rule": "12-24",
+   "src": [
+    "https://korinthos.gr/afto-einai-to-programma-ton-christougenniatikon-ekdiloseon-ston-dimo-korinthion/"
+   ],
+   "o": "Δήμος Κορινθίων",
+   "last": 2026
+  },
+  "ethima-korinthos-20261230": {
+   "t": "Μεγάλη παρέλαση με τον Άγιο Βασίλη, ξωτικά και χριστουγεννιάτικο τρενάκι",
+   "c": "ethima",
+   "v": "Κόρινθος",
+   "d": "Δήμος Κορινθίων",
+   "pe": "Κορινθία",
+   "p": "Πελοπόννησος",
+   "lat": 37.93826,
+   "lng": 22.93246,
+   "time": "11:30",
+   "rule": "12-30",
+   "src": [
+    "https://korinthos.gr/afto-einai-to-programma-ton-christougenniatikon-ekdiloseon-ston-dimo-korinthion/"
+   ],
+   "o": "Δήμος Κορινθίων",
+   "last": 2026
+  },
+  "ethima-agrinio-20261220": {
+   "t": "«Ένα καράβι κάλαντα» με νεανική χορωδία και ποντιακούς χορούς στο Δημοτικό Θέατρο",
+   "c": "ethima",
+   "v": "Αγρίνιο",
+   "d": "Δήμος Αγρινίου",
+   "pe": "Αιτωλοακαρνανία",
+   "p": "Δυτική Ελλάδα",
+   "lat": 38.62376,
+   "lng": 21.4095,
+   "time": "19:30",
+   "rule": "12-20",
+   "src": [
+    "https://agrinio.gr/dimos/to-agrinio-ypodexetai-ta-xristoygenna-to-programma-ekdhlwsewn-paramy8i-apo-zaxarh/"
+   ],
+   "o": "Δήμος Αγρινίου",
+   "last": 2026
+  },
+  "ethima-agrinio-20261223": {
+   "t": "Κάλαντα από όλη την Ελλάδα από σχολή βυζαντινής μουσικής της Μητρόπολης",
+   "c": "ethima",
+   "v": "Αγρίνιο",
+   "d": "Δήμος Αγρινίου",
+   "pe": "Αιτωλοακαρνανία",
+   "p": "Δυτική Ελλάδα",
+   "lat": 38.62376,
+   "lng": 21.4095,
+   "time": "19:00",
+   "rule": "12-23",
+   "src": [
+    "https://agrinio.gr/dimos/to-agrinio-ypodexetai-ta-xristoygenna-to-programma-ekdhlwsewn-paramy8i-apo-zaxarh/"
+   ],
+   "o": "Ιερά Μητρόπολη Αιτωλίας και Ακαρνανίας",
+   "last": 2026
+  },
+  "ethima-agrinio-20261230": {
+   "t": "Συνάντηση χορωδιών και κάλαντα στην πλατεία Δημοκρατίας",
+   "c": "ethima",
+   "v": "Αγρίνιο",
+   "d": "Δήμος Αγρινίου",
+   "pe": "Αιτωλοακαρνανία",
+   "p": "Δυτική Ελλάδα",
+   "lat": 38.62376,
+   "lng": 21.4095,
+   "time": "12:00",
+   "rule": "12-30",
+   "src": [
+    "https://agrinio.gr/dimos/to-agrinio-ypodexetai-ta-xristoygenna-to-programma-ekdhlwsewn-paramy8i-apo-zaxarh/"
+   ],
+   "o": "Ιερά Μητρόπολη Αιτωλίας και Ακαρνανίας",
+   "last": 2026
+  },
+  "ethima-agrinio-20270106": {
+   "t": "Θεοφάνεια: Αγιασμός των υδάτων και κατάδυση του Σταυρού",
+   "c": "ethima",
+   "v": "Αγρίνιο",
+   "d": "Δήμος Αγρινίου",
+   "pe": "Αιτωλοακαρνανία",
+   "p": "Δυτική Ελλάδα",
+   "lat": 38.62376,
+   "lng": 21.4095,
+   "time": "09:30",
+   "rule": "01-06",
+   "src": [
+    "https://agrinio.gr/dimos/to-agrinio-ypodexetai-ta-xristoygenna-to-programma-ekdhlwsewn-paramy8i-apo-zaxarh/"
+   ],
+   "o": "Δήμος Αγρινίου",
+   "last": 2027
   }
  }
 }
