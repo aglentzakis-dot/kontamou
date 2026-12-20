@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "source": "Δημόσιες πηγές (Δήμοι, σύλλογοι, ανοιχτά δεδομένα) — με δικά μας λόγια και σύνδεσμο προς την πηγή",
  "items": [
   {
@@ -313,7 +313,7 @@
    "st": "ok",
    "by": "auto",
    "add": "2026-12-13",
-   "chk": "2026-12-13",
+   "chk": "2026-12-20",
    "h": []
   },
   {
@@ -3960,6 +3960,28 @@
    "h": []
   },
   {
+   "id": "paidikes-irakleio-20261223",
+   "c": "paidikes",
+   "s": "2026-12-23T17:00",
+   "lat": 35.33576,
+   "lng": 25.13816,
+   "t": "Χριστουγεννιάτικη παράσταση κουκλοθεάτρου για παιδιά στο Πάρκο Γεωργιάδη",
+   "v": "Ηράκλειο",
+   "d": "Δήμος Ηρακλείου",
+   "pe": "Ηράκλειο",
+   "p": "Κρήτη",
+   "o": "Δήμος Ηρακλείου",
+   "src": [
+    "https://www.heraklion.gr/sto-karouzel-tou-parkou-georgiadi-me-tous-mikrous-mathites-tou-a-kentrou-proscholikis-agogis-o-dimarchos-irakleiou-oles-oi-ekdiloseis-gia-ta-christougenna-stin-poli-2026/",
+    "https://www.heraklionculture.gr/xmas-in-heraklion-2026/"
+   ],
+   "st": "ok",
+   "by": "org",
+   "add": "2026-12-20",
+   "chk": "2026-12-20",
+   "h": []
+  },
+  {
    "id": "paidikes-kalamata-20261223",
    "c": "paidikes",
    "s": "2026-12-23T17:00",
@@ -4020,6 +4042,50 @@
    "by": "auto",
    "add": "2026-12-17",
    "chk": "2026-12-17",
+   "h": []
+  },
+  {
+   "id": "synavl-irakleio-20261223",
+   "c": "synavl",
+   "s": "2026-12-23T17:30",
+   "lat": 35.3382,
+   "lng": 25.137,
+   "t": "Κάλαντα από τη χορωδία του Συλλόγου Μικρασιατών Κρήτης «Άγιος Πολύκαρπος» στην Πλατεία Ελευθερίας",
+   "v": "Ηράκλειο",
+   "d": "Δήμος Ηρακλείου",
+   "pe": "Ηράκλειο",
+   "p": "Κρήτη",
+   "o": "Δήμος Ηρακλείου",
+   "src": [
+    "https://www.heraklion.gr/sto-karouzel-tou-parkou-georgiadi-me-tous-mikrous-mathites-tou-a-kentrou-proscholikis-agogis-o-dimarchos-irakleiou-oles-oi-ekdiloseis-gia-ta-christougenna-stin-poli-2026/",
+    "https://www.heraklionculture.gr/xmas-in-heraklion-2026/"
+   ],
+   "st": "ok",
+   "by": "org",
+   "add": "2026-12-20",
+   "chk": "2026-12-20",
+   "h": []
+  },
+  {
+   "id": "synavl-irakleio-20261223-2",
+   "c": "synavl",
+   "s": "2026-12-23T18:00",
+   "lat": 35.3382,
+   "lng": 25.137,
+   "t": "Ποπ και ροκ συναυλία από το συγκρότημα του Έντεχνου Ωδείου στην Πλατεία Ελευθερίας",
+   "v": "Ηράκλειο",
+   "d": "Δήμος Ηρακλείου",
+   "pe": "Ηράκλειο",
+   "p": "Κρήτη",
+   "o": "Δήμος Ηρακλείου",
+   "src": [
+    "https://www.heraklion.gr/sto-karouzel-tou-parkou-georgiadi-me-tous-mikrous-mathites-tou-a-kentrou-proscholikis-agogis-o-dimarchos-irakleiou-oles-oi-ekdiloseis-gia-ta-christougenna-stin-poli-2026/",
+    "https://www.heraklionculture.gr/xmas-in-heraklion-2026/"
+   ],
+   "st": "ok",
+   "by": "org",
+   "add": "2026-12-20",
+   "chk": "2026-12-20",
    "h": []
   },
   {
@@ -4169,6 +4235,28 @@
    "h": []
   },
   {
+   "id": "synavl-irakleio-20261223-3",
+   "c": "synavl",
+   "s": "2026-12-23T19:00",
+   "lat": 35.3382,
+   "lng": 25.137,
+   "t": "Χορωδιακή συναυλία «Αγγέλων Ωδή» της Ένωσης Γυναικείων Σωματείων Ηρακλείου στην Πλατεία Ελευθερίας",
+   "v": "Ηράκλειο",
+   "d": "Δήμος Ηρακλείου",
+   "pe": "Ηράκλειο",
+   "p": "Κρήτη",
+   "o": "Δήμος Ηρακλείου",
+   "src": [
+    "https://www.heraklion.gr/sto-karouzel-tou-parkou-georgiadi-me-tous-mikrous-mathites-tou-a-kentrou-proscholikis-agogis-o-dimarchos-irakleiou-oles-oi-ekdiloseis-gia-ta-christougenna-stin-poli-2026/",
+    "https://www.heraklionculture.gr/xmas-in-heraklion-2026/"
+   ],
+   "st": "ok",
+   "by": "org",
+   "add": "2026-12-20",
+   "chk": "2026-12-20",
+   "h": []
+  },
+  {
    "id": "synavl-kastoria-20261223",
    "c": "synavl",
    "s": "2026-12-23T19:00",
@@ -4250,6 +4338,28 @@
    "by": "auto",
    "add": "2026-12-17",
    "chk": "2026-12-17",
+   "h": []
+  },
+  {
+   "id": "synavl-irakleio-20261223-4",
+   "c": "synavl",
+   "s": "2026-12-23T20:00",
+   "lat": 35.3382,
+   "lng": 25.137,
+   "t": "Μουσική βραδιά με επιτυχίες από τη δεκαετία του '50 και μετά, από τους JUKEBOX BAND, στην Πλατεία Ελευθερίας",
+   "v": "Ηράκλειο",
+   "d": "Δήμος Ηρακλείου",
+   "pe": "Ηράκλειο",
+   "p": "Κρήτη",
+   "o": "Δήμος Ηρακλείου",
+   "src": [
+    "https://www.heraklion.gr/sto-karouzel-tou-parkou-georgiadi-me-tous-mikrous-mathites-tou-a-kentrou-proscholikis-agogis-o-dimarchos-irakleiou-oles-oi-ekdiloseis-gia-ta-christougenna-stin-poli-2026/",
+    "https://www.heraklionculture.gr/xmas-in-heraklion-2026/"
+   ],
+   "st": "ok",
+   "by": "org",
+   "add": "2026-12-20",
+   "chk": "2026-12-20",
    "h": []
   },
   {
@@ -4439,6 +4549,28 @@
    "by": "auto",
    "add": "2026-12-17",
    "chk": "2026-12-17",
+   "h": []
+  },
+  {
+   "id": "paidikes-irakleio-20261224",
+   "c": "paidikes",
+   "s": "2026-12-24T11:00",
+   "lat": 35.33576,
+   "lng": 25.13816,
+   "t": "Χριστουγεννιάτικη αφήγηση στο ύπαιθρο για παιδιά και οικογένειες από τη Βικελαία, στο Πάρκο Γεωργιάδη",
+   "v": "Ηράκλειο",
+   "d": "Δήμος Ηρακλείου",
+   "pe": "Ηράκλειο",
+   "p": "Κρήτη",
+   "o": "Δήμος Ηρακλείου",
+   "src": [
+    "https://www.heraklion.gr/sto-karouzel-tou-parkou-georgiadi-me-tous-mikrous-mathites-tou-a-kentrou-proscholikis-agogis-o-dimarchos-irakleiou-oles-oi-ekdiloseis-gia-ta-christougenna-stin-poli-2026/",
+    "https://www.heraklionculture.gr/xmas-in-heraklion-2026/"
+   ],
+   "st": "ok",
+   "by": "org",
+   "add": "2026-12-20",
+   "chk": "2026-12-20",
    "h": []
   },
   {
@@ -4632,6 +4764,28 @@
    "h": []
   },
   {
+   "id": "ethima-irakleio-20261224",
+   "c": "ethima",
+   "s": "2026-12-24T18:00",
+   "lat": 35.3382,
+   "lng": 25.137,
+   "t": "Παραμονή Χριστουγέννων: πορεία με κάλαντα και χορούς από τη Χρυσοπηγή έως την Πλατεία Ελευθερίας",
+   "v": "Ηράκλειο",
+   "d": "Δήμος Ηρακλείου",
+   "pe": "Ηράκλειο",
+   "p": "Κρήτη",
+   "o": "Δήμος Ηρακλείου",
+   "src": [
+    "https://www.heraklion.gr/sto-karouzel-tou-parkou-georgiadi-me-tous-mikrous-mathites-tou-a-kentrou-proscholikis-agogis-o-dimarchos-irakleiou-oles-oi-ekdiloseis-gia-ta-christougenna-stin-poli-2026/",
+    "https://www.heraklionculture.gr/xmas-in-heraklion-2026/"
+   ],
+   "st": "ok",
+   "by": "org",
+   "add": "2026-12-20",
+   "chk": "2026-12-20",
+   "h": []
+  },
+  {
    "id": "paidikes-amfissa-20261224",
    "c": "paidikes",
    "s": "2026-12-24T18:00",
@@ -4755,6 +4909,28 @@
    "by": "auto",
    "add": "2026-12-17",
    "chk": "2026-12-17",
+   "h": []
+  },
+  {
+   "id": "synavl-irakleio-20261224",
+   "c": "synavl",
+   "s": "2026-12-24T20:00",
+   "lat": 35.3382,
+   "lng": 25.137,
+   "t": "Συναυλία της Δημοτικής Φιλαρμονικής Ηρακλείου την παραμονή των Χριστουγέννων στην Πλατεία Ελευθερίας",
+   "v": "Ηράκλειο",
+   "d": "Δήμος Ηρακλείου",
+   "pe": "Ηράκλειο",
+   "p": "Κρήτη",
+   "o": "Δήμος Ηρακλείου",
+   "src": [
+    "https://www.heraklion.gr/sto-karouzel-tou-parkou-georgiadi-me-tous-mikrous-mathites-tou-a-kentrou-proscholikis-agogis-o-dimarchos-irakleiou-oles-oi-ekdiloseis-gia-ta-christougenna-stin-poli-2026/",
+    "https://www.heraklionculture.gr/xmas-in-heraklion-2026/"
+   ],
+   "st": "ok",
+   "by": "org",
+   "add": "2026-12-20",
+   "chk": "2026-12-20",
    "h": []
   },
   {
@@ -4884,6 +5060,28 @@
    "h": []
   },
   {
+   "id": "paidikes-irakleio-20261226",
+   "c": "paidikes",
+   "s": "2026-12-26T17:00",
+   "lat": 35.33576,
+   "lng": 25.13816,
+   "t": "Διαδραστική χριστουγεννιάτικη παράσταση με ξωτικό και καλικάντζαρο στο Πάρκο Γεωργιάδη",
+   "v": "Ηράκλειο",
+   "d": "Δήμος Ηρακλείου",
+   "pe": "Ηράκλειο",
+   "p": "Κρήτη",
+   "o": "Δήμος Ηρακλείου",
+   "src": [
+    "https://www.heraklion.gr/sto-karouzel-tou-parkou-georgiadi-me-tous-mikrous-mathites-tou-a-kentrou-proscholikis-agogis-o-dimarchos-irakleiou-oles-oi-ekdiloseis-gia-ta-christougenna-stin-poli-2026/",
+    "https://www.heraklionculture.gr/xmas-in-heraklion-2026/"
+   ],
+   "st": "ok",
+   "by": "org",
+   "add": "2026-12-20",
+   "chk": "2026-12-20",
+   "h": []
+  },
+  {
    "id": "glenti-pythagoreio-20261226",
    "c": "glenti",
    "s": "2026-12-26T18:00",
@@ -5010,6 +5208,28 @@
    "h": []
   },
   {
+   "id": "synavl-irakleio-20261226",
+   "c": "synavl",
+   "s": "2026-12-26T20:00",
+   "lat": 35.3382,
+   "lng": 25.137,
+   "t": "Συναυλία «Η εποχή του ονείρου» με δύο τραγουδιστές και μικρή ορχήστρα στην Πλατεία Ελευθερίας",
+   "v": "Ηράκλειο",
+   "d": "Δήμος Ηρακλείου",
+   "pe": "Ηράκλειο",
+   "p": "Κρήτη",
+   "o": "Δήμος Ηρακλείου",
+   "src": [
+    "https://www.heraklion.gr/sto-karouzel-tou-parkou-georgiadi-me-tous-mikrous-mathites-tou-a-kentrou-proscholikis-agogis-o-dimarchos-irakleiou-oles-oi-ekdiloseis-gia-ta-christougenna-stin-poli-2026/",
+    "https://www.heraklionculture.gr/xmas-in-heraklion-2026/"
+   ],
+   "st": "ok",
+   "by": "org",
+   "add": "2026-12-20",
+   "chk": "2026-12-20",
+   "h": []
+  },
+  {
    "id": "synavl-serres-20261226",
    "c": "synavl",
    "s": "2026-12-26T20:00",
@@ -5112,6 +5332,27 @@
    "by": "auto",
    "add": "2026-12-17",
    "chk": "2026-12-17",
+   "h": []
+  },
+  {
+   "id": "ethima-irakleio-20261227",
+   "c": "ethima",
+   "s": "2026-12-27T11:00",
+   "lat": 35.3382,
+   "lng": 25.137,
+   "t": "Παρασκευή και μοίρασμα κουμπανακιών από τον Πολιτιστικό Σύλλογο Αθάνατος στην Πλατεία Ελευθερίας",
+   "v": "Ηράκλειο",
+   "d": "Δήμος Ηρακλείου",
+   "pe": "Ηράκλειο",
+   "p": "Κρήτη",
+   "o": "Δήμος Ηρακλείου",
+   "src": [
+    "https://www.heraklionculture.gr/xmas-in-heraklion-2026/"
+   ],
+   "st": "ok",
+   "by": "org",
+   "add": "2026-12-20",
+   "chk": "2026-12-20",
    "h": []
   },
   {
@@ -5367,6 +5608,28 @@
    "h": []
   },
   {
+   "id": "paidikes-irakleio-20261227",
+   "c": "paidikes",
+   "s": "2026-12-27T17:00",
+   "lat": 35.33576,
+   "lng": 25.13816,
+   "t": "Θέατρο σκιών «Η Πρωτοχρονιά του Καραγκιόζη» στο Πάρκο Γεωργιάδη",
+   "v": "Ηράκλειο",
+   "d": "Δήμος Ηρακλείου",
+   "pe": "Ηράκλειο",
+   "p": "Κρήτη",
+   "o": "Δήμος Ηρακλείου",
+   "src": [
+    "https://www.heraklion.gr/sto-karouzel-tou-parkou-georgiadi-me-tous-mikrous-mathites-tou-a-kentrou-proscholikis-agogis-o-dimarchos-irakleiou-oles-oi-ekdiloseis-gia-ta-christougenna-stin-poli-2026/",
+    "https://www.heraklionculture.gr/xmas-in-heraklion-2026/"
+   ],
+   "st": "ok",
+   "by": "org",
+   "add": "2026-12-20",
+   "chk": "2026-12-20",
+   "h": []
+  },
+  {
    "id": "paidikes-korinthos-20261227",
    "c": "paidikes",
    "s": "2026-12-27T18:00",
@@ -5430,6 +5693,28 @@
    "h": []
   },
   {
+   "id": "synavl-irakleio-20261227",
+   "c": "synavl",
+   "s": "2026-12-27T19:00",
+   "lat": 35.3382,
+   "lng": 25.137,
+   "t": "Συναυλία καλάντων με παραδοσιακές χορωδίες, ανάμεσά τους των Καστροδούντηδων και των Ανωγείων, στην Πλατεία Ελευθερίας",
+   "v": "Ηράκλειο",
+   "d": "Δήμος Ηρακλείου",
+   "pe": "Ηράκλειο",
+   "p": "Κρήτη",
+   "o": "Δήμος Ηρακλείου",
+   "src": [
+    "https://www.heraklion.gr/sto-karouzel-tou-parkou-georgiadi-me-tous-mikrous-mathites-tou-a-kentrou-proscholikis-agogis-o-dimarchos-irakleiou-oles-oi-ekdiloseis-gia-ta-christougenna-stin-poli-2026/",
+    "https://www.heraklionculture.gr/xmas-in-heraklion-2026/"
+   ],
+   "st": "ok",
+   "by": "org",
+   "add": "2026-12-20",
+   "chk": "2026-12-20",
+   "h": []
+  },
+  {
    "id": "synavl-marousi-20261227",
    "c": "synavl",
    "s": "2026-12-27T19:00",
@@ -5472,6 +5757,28 @@
    "h": []
   },
   {
+   "id": "synavl-irakleio-20261227-2",
+   "c": "synavl",
+   "s": "2026-12-27T20:00",
+   "lat": 35.3382,
+   "lng": 25.137,
+   "t": "Μουσικό ταξίδι στην παλιά Κρήτη «Ανάμεσα σε Δύση και Ανατολή» στην Πλατεία Ελευθερίας",
+   "v": "Ηράκλειο",
+   "d": "Δήμος Ηρακλείου",
+   "pe": "Ηράκλειο",
+   "p": "Κρήτη",
+   "o": "Δήμος Ηρακλείου",
+   "src": [
+    "https://www.heraklion.gr/sto-karouzel-tou-parkou-georgiadi-me-tous-mikrous-mathites-tou-a-kentrou-proscholikis-agogis-o-dimarchos-irakleiou-oles-oi-ekdiloseis-gia-ta-christougenna-stin-poli-2026/",
+    "https://www.heraklionculture.gr/xmas-in-heraklion-2026/"
+   ],
+   "st": "ok",
+   "by": "org",
+   "add": "2026-12-20",
+   "chk": "2026-12-20",
+   "h": []
+  },
+  {
    "id": "synavl-kalampaka-20261228",
    "c": "synavl",
    "s": "2026-12-28T12:00",
@@ -5490,6 +5797,28 @@
    "by": "auto",
    "add": "2026-12-17",
    "chk": "2026-12-17",
+   "h": []
+  },
+  {
+   "id": "paidikes-irakleio-20261228",
+   "c": "paidikes",
+   "s": "2026-12-28T16:30",
+   "lat": 35.33883,
+   "lng": 25.13338,
+   "t": "Χριστουγεννιάτικη ανάγνωση και παιχνίδι για παιδιά 4–8 ετών στη Βικελαία (με κράτηση θέσης)",
+   "v": "Ηράκλειο",
+   "d": "Δήμος Ηρακλείου",
+   "pe": "Ηράκλειο",
+   "p": "Κρήτη",
+   "o": "Δήμος Ηρακλείου",
+   "src": [
+    "https://www.heraklion.gr/sto-karouzel-tou-parkou-georgiadi-me-tous-mikrous-mathites-tou-a-kentrou-proscholikis-agogis-o-dimarchos-irakleiou-oles-oi-ekdiloseis-gia-ta-christougenna-stin-poli-2026/",
+    "https://www.heraklionculture.gr/xmas-in-heraklion-2026/"
+   ],
+   "st": "ok",
+   "by": "org",
+   "add": "2026-12-20",
+   "chk": "2026-12-20",
    "h": []
   },
   {
@@ -5574,6 +5903,28 @@
    "by": "auto",
    "add": "2026-12-17",
    "chk": "2026-12-17",
+   "h": []
+  },
+  {
+   "id": "ethima-irakleio-20261228",
+   "c": "ethima",
+   "s": "2026-12-28T18:30",
+   "lat": 35.3382,
+   "lng": 25.137,
+   "t": "Τα χριστουγεννιάτικα έθιμα της Ηπείρου: ομιλία και δρώμενο από την Αδελφότητα Ηπειρωτών στην Πλατεία Ελευθερίας",
+   "v": "Ηράκλειο",
+   "d": "Δήμος Ηρακλείου",
+   "pe": "Ηράκλειο",
+   "p": "Κρήτη",
+   "o": "Δήμος Ηρακλείου",
+   "src": [
+    "https://www.heraklion.gr/sto-karouzel-tou-parkou-georgiadi-me-tous-mikrous-mathites-tou-a-kentrou-proscholikis-agogis-o-dimarchos-irakleiou-oles-oi-ekdiloseis-gia-ta-christougenna-stin-poli-2026/",
+    "https://www.heraklionculture.gr/xmas-in-heraklion-2026/"
+   ],
+   "st": "ok",
+   "by": "org",
+   "add": "2026-12-20",
+   "chk": "2026-12-20",
    "h": []
   },
   {
@@ -5703,6 +6054,28 @@
    "h": []
   },
   {
+   "id": "synavl-irakleio-20261228",
+   "c": "synavl",
+   "s": "2026-12-28T20:00",
+   "lat": 35.3382,
+   "lng": 25.137,
+   "t": "Ποπ και ροκ επιτυχίες από τη δεκαετία του '60 με το τρίο «Memories» στην Πλατεία Ελευθερίας",
+   "v": "Ηράκλειο",
+   "d": "Δήμος Ηρακλείου",
+   "pe": "Ηράκλειο",
+   "p": "Κρήτη",
+   "o": "Δήμος Ηρακλείου",
+   "src": [
+    "https://www.heraklion.gr/sto-karouzel-tou-parkou-georgiadi-me-tous-mikrous-mathites-tou-a-kentrou-proscholikis-agogis-o-dimarchos-irakleiou-oles-oi-ekdiloseis-gia-ta-christougenna-stin-poli-2026/",
+    "https://www.heraklionculture.gr/xmas-in-heraklion-2026/"
+   ],
+   "st": "ok",
+   "by": "org",
+   "add": "2026-12-20",
+   "chk": "2026-12-20",
+   "h": []
+  },
+  {
    "id": "synavl-serres-20261228",
    "c": "synavl",
    "s": "2026-12-28T20:00",
@@ -5768,6 +6141,28 @@
    "h": []
   },
   {
+   "id": "paidikes-irakleio-20261229",
+   "c": "paidikes",
+   "s": "2026-12-29T11:00",
+   "lat": 35.33883,
+   "lng": 25.13338,
+   "t": "Χριστουγεννιάτικο κυνήγι θησαυρού για παιδιά 7–12 ετών στη Βικελαία (με κράτηση θέσης)",
+   "v": "Ηράκλειο",
+   "d": "Δήμος Ηρακλείου",
+   "pe": "Ηράκλειο",
+   "p": "Κρήτη",
+   "o": "Δήμος Ηρακλείου",
+   "src": [
+    "https://www.heraklion.gr/sto-karouzel-tou-parkou-georgiadi-me-tous-mikrous-mathites-tou-a-kentrou-proscholikis-agogis-o-dimarchos-irakleiou-oles-oi-ekdiloseis-gia-ta-christougenna-stin-poli-2026/",
+    "https://www.heraklionculture.gr/xmas-in-heraklion-2026/"
+   ],
+   "st": "ok",
+   "by": "org",
+   "add": "2026-12-20",
+   "chk": "2026-12-20",
+   "h": []
+  },
+  {
    "id": "paidikes-souda-20261229",
    "c": "paidikes",
    "s": "2026-12-29T11:00",
@@ -5807,6 +6202,28 @@
    "by": "auto",
    "add": "2026-12-15",
    "chk": "2026-12-15",
+   "h": []
+  },
+  {
+   "id": "paidikes-irakleio-20261229-2",
+   "c": "paidikes",
+   "s": "2026-12-29T17:00",
+   "lat": 35.33576,
+   "lng": 25.13816,
+   "t": "Γιορτινή μουσική για παιδιά από την ομάδα Kultur Multur στο Πάρκο Γεωργιάδη",
+   "v": "Ηράκλειο",
+   "d": "Δήμος Ηρακλείου",
+   "pe": "Ηράκλειο",
+   "p": "Κρήτη",
+   "o": "Δήμος Ηρακλείου",
+   "src": [
+    "https://www.heraklion.gr/sto-karouzel-tou-parkou-georgiadi-me-tous-mikrous-mathites-tou-a-kentrou-proscholikis-agogis-o-dimarchos-irakleiou-oles-oi-ekdiloseis-gia-ta-christougenna-stin-poli-2026/",
+    "https://www.heraklionculture.gr/xmas-in-heraklion-2026/"
+   ],
+   "st": "ok",
+   "by": "org",
+   "add": "2026-12-20",
+   "chk": "2026-12-20",
    "h": []
   },
   {
@@ -5853,6 +6270,28 @@
    "h": []
   },
   {
+   "id": "synavl-irakleio-20261229",
+   "c": "synavl",
+   "s": "2026-12-29T18:00",
+   "lat": 35.3382,
+   "lng": 25.137,
+   "t": "Συναυλία των παιδικών και νεανικών χορωδιών του Ωδείου Κρήτης στην Πλατεία Ελευθερίας",
+   "v": "Ηράκλειο",
+   "d": "Δήμος Ηρακλείου",
+   "pe": "Ηράκλειο",
+   "p": "Κρήτη",
+   "o": "Δήμος Ηρακλείου",
+   "src": [
+    "https://www.heraklion.gr/sto-karouzel-tou-parkou-georgiadi-me-tous-mikrous-mathites-tou-a-kentrou-proscholikis-agogis-o-dimarchos-irakleiou-oles-oi-ekdiloseis-gia-ta-christougenna-stin-poli-2026/",
+    "https://www.heraklionculture.gr/xmas-in-heraklion-2026/"
+   ],
+   "st": "ok",
+   "by": "org",
+   "add": "2026-12-20",
+   "chk": "2026-12-20",
+   "h": []
+  },
+  {
    "id": "festival-feres-20261229",
    "c": "festival",
    "s": "2026-12-29T19:00",
@@ -5895,6 +6334,28 @@
    "h": []
   },
   {
+   "id": "synavl-irakleio-20261229-2",
+   "c": "synavl",
+   "s": "2026-12-29T19:00",
+   "lat": 35.3382,
+   "lng": 25.137,
+   "t": "Η χορωδία «Ιωνία Αηδών» σε τραγούδια Ελλήνων συνθετών στην Πλατεία Ελευθερίας",
+   "v": "Ηράκλειο",
+   "d": "Δήμος Ηρακλείου",
+   "pe": "Ηράκλειο",
+   "p": "Κρήτη",
+   "o": "Δήμος Ηρακλείου",
+   "src": [
+    "https://www.heraklion.gr/sto-karouzel-tou-parkou-georgiadi-me-tous-mikrous-mathites-tou-a-kentrou-proscholikis-agogis-o-dimarchos-irakleiou-oles-oi-ekdiloseis-gia-ta-christougenna-stin-poli-2026/",
+    "https://www.heraklionculture.gr/xmas-in-heraklion-2026/"
+   ],
+   "st": "ok",
+   "by": "org",
+   "add": "2026-12-20",
+   "chk": "2026-12-20",
+   "h": []
+  },
+  {
    "id": "synavl-larisa-20261229",
    "c": "synavl",
    "s": "2026-12-29T19:30",
@@ -5913,6 +6374,27 @@
    "by": "auto",
    "add": "2026-12-17",
    "chk": "2026-12-17",
+   "h": []
+  },
+  {
+   "id": "synavl-irakleio-20261229-3",
+   "c": "synavl",
+   "s": "2026-12-29T20:00",
+   "lat": 35.3382,
+   "lng": 25.137,
+   "t": "Βραδιά σόουλ, φανκ, ντίσκο και ροκ με τους Bats In The House στην Πλατεία Ελευθερίας",
+   "v": "Ηράκλειο",
+   "d": "Δήμος Ηρακλείου",
+   "pe": "Ηράκλειο",
+   "p": "Κρήτη",
+   "o": "Δήμος Ηρακλείου",
+   "src": [
+    "https://www.heraklionculture.gr/xmas-in-heraklion-2026/"
+   ],
+   "st": "ok",
+   "by": "org",
+   "add": "2026-12-20",
+   "chk": "2026-12-20",
    "h": []
   },
   {
@@ -5997,6 +6479,28 @@
    "by": "auto",
    "add": "2026-11-12",
    "chk": "2026-12-17",
+   "h": []
+  },
+  {
+   "id": "paidikes-irakleio-20261230",
+   "c": "paidikes",
+   "s": "2026-12-30T11:00",
+   "lat": 35.33883,
+   "lng": 25.13338,
+   "t": "Γιορτινή συνάντηση για μωρά έως 12 μηνών με τον γονιό τους στη Βικελαία (με κράτηση θέσης)",
+   "v": "Ηράκλειο",
+   "d": "Δήμος Ηρακλείου",
+   "pe": "Ηράκλειο",
+   "p": "Κρήτη",
+   "o": "Δήμος Ηρακλείου",
+   "src": [
+    "https://www.heraklion.gr/sto-karouzel-tou-parkou-georgiadi-me-tous-mikrous-mathites-tou-a-kentrou-proscholikis-agogis-o-dimarchos-irakleiou-oles-oi-ekdiloseis-gia-ta-christougenna-stin-poli-2026/",
+    "https://www.heraklionculture.gr/xmas-in-heraklion-2026/"
+   ],
+   "st": "ok",
+   "by": "org",
+   "add": "2026-12-20",
+   "chk": "2026-12-20",
    "h": []
   },
   {
@@ -6289,6 +6793,28 @@
    "by": "auto",
    "add": "2026-12-07",
    "chk": "2026-12-07",
+   "h": []
+  },
+  {
+   "id": "synavl-irakleio-20261230",
+   "c": "synavl",
+   "s": "2026-12-30T20:00",
+   "lat": 35.3382,
+   "lng": 25.137,
+   "t": "Ποπ διασκευές με το ηρακλειώτικο συγκρότημα Laundry στην Πλατεία Ελευθερίας",
+   "v": "Ηράκλειο",
+   "d": "Δήμος Ηρακλείου",
+   "pe": "Ηράκλειο",
+   "p": "Κρήτη",
+   "o": "Δήμος Ηρακλείου",
+   "src": [
+    "https://www.heraklion.gr/sto-karouzel-tou-parkou-georgiadi-me-tous-mikrous-mathites-tou-a-kentrou-proscholikis-agogis-o-dimarchos-irakleiou-oles-oi-ekdiloseis-gia-ta-christougenna-stin-poli-2026/",
+    "https://www.heraklionculture.gr/xmas-in-heraklion-2026/"
+   ],
+   "st": "ok",
+   "by": "org",
+   "add": "2026-12-20",
+   "chk": "2026-12-20",
    "h": []
   },
   {
