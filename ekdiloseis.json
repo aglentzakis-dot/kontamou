@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "source": "Δημόσιες πηγές (Δήμοι, σύλλογοι, ανοιχτά δεδομένα) — με δικά μας λόγια και σύνδεσμο προς την πηγή",
  "items": [
   {
@@ -67,6 +67,33 @@
    "add": "2026-11-19",
    "chk": "2026-12-17",
    "h": []
+  },
+  {
+   "id": "agores-peristeri-20261208",
+   "c": "agores",
+   "s": "2026-11-25",
+   "lat": 38.015,
+   "lng": 23.6915,
+   "t": "Χριστουγεννιάτικη αγορά και παιχνίδια στην Πλατεία Δημαρχείου Περιστερίου",
+   "v": "Περιστέρι",
+   "d": "Δήμος Περιστερίου",
+   "pe": "Δυτικός Τομέας Αθηνών",
+   "p": "Αττική",
+   "o": "Δήμος Περιστερίου",
+   "e": "2027-01-06",
+   "src": [
+    "https://www.peristeri.gr/32959/to-peristeri-giortazei-ta-christoygenna-me-ena-ploysio-programma-ekdiloseon/"
+   ],
+   "st": "changed",
+   "by": "org",
+   "add": "2026-12-07",
+   "chk": "2026-12-21",
+   "h": [
+    {
+     "d": "2026-12-21",
+     "t": "Αλλαγή: ημερομηνία/ώρα (2026-12-08 → 2026-11-25)"
+    }
+   ]
   },
   {
    "id": "ektheseis-komotini-20261201",
@@ -183,28 +210,6 @@
      "t": "Αλλαγή: τίτλος («Οι Γερμανοί ξανάρχονται» στο Θέατρο της Παλαιάς Ηλεκτρικής Εταιρείας Βόλου → «Οι Γερμανοί ξανάρχονται» στην Παλαιά Ηλεκτρική Εταιρεία Βόλου (πα"
     }
    ]
-  },
-  {
-   "id": "agores-peristeri-20261208",
-   "c": "agores",
-   "s": "2026-12-08",
-   "lat": 38.015,
-   "lng": 23.6915,
-   "t": "Χριστουγεννιάτικη αγορά και παιχνίδια στην Πλατεία Δημαρχείου Περιστερίου",
-   "v": "Περιστέρι",
-   "d": "Δήμος Περιστερίου",
-   "pe": "Δυτικός Τομέας Αθηνών",
-   "p": "Αττική",
-   "o": "Δήμος Περιστερίου",
-   "e": "2027-01-06",
-   "src": [
-    "https://www.peristeri.gr/32959/to-peristeri-giortazei-ta-christoygenna-me-ena-ploysio-programma-ekdiloseon/"
-   ],
-   "st": "ok",
-   "by": "org",
-   "add": "2026-12-07",
-   "chk": "2026-12-07",
-   "h": []
   },
   {
    "id": "festival-kastoria-20261208",
@@ -577,7 +582,29 @@
    "st": "ok",
    "by": "org",
    "add": "2026-12-07",
-   "chk": "2026-12-07",
+   "chk": "2026-12-21",
+   "h": []
+  },
+  {
+   "id": "theatro-athina-20261218",
+   "c": "theatro",
+   "s": "2026-12-18",
+   "lat": 37.9758,
+   "lng": 23.7497,
+   "t": "Μπαλέτο «Ο γύρος του κόσμου σε 80 ημέρες» στο Μέγαρο Μουσικής",
+   "v": "Αθήνα",
+   "d": "Δήμος Αθηναίων",
+   "pe": "Κεντρικός Τομέας Αθηνών",
+   "p": "Αττική",
+   "o": "Μέγαρο Μουσικής Αθηνών",
+   "e": "2026-12-30",
+   "src": [
+    "https://www.megaron.gr/christougenna-sto-megaro-2026-2027/"
+   ],
+   "st": "ok",
+   "by": "auto",
+   "add": "2026-12-21",
+   "chk": "2026-12-21",
    "h": []
   },
   {
@@ -731,7 +758,7 @@
    "st": "ok",
    "by": "org",
    "add": "2026-12-07",
-   "chk": "2026-12-07",
+   "chk": "2026-12-21",
    "h": []
   },
   {
@@ -1237,7 +1264,7 @@
    "st": "ok",
    "by": "org",
    "add": "2026-12-07",
-   "chk": "2026-12-07",
+   "chk": "2026-12-21",
    "h": []
   },
   {
@@ -3014,6 +3041,27 @@
    "h": []
   },
   {
+   "id": "paidikes-rodos-20261222",
+   "c": "paidikes",
+   "s": "2026-12-22T18:00",
+   "lat": 36.4349,
+   "lng": 28.2176,
+   "t": "Παιδική παράσταση «Ο Μικρός Τυμπανιστής» στο χριστουγεννιάτικο χωριό",
+   "v": "Ρόδος",
+   "d": "Δήμος Ρόδου",
+   "pe": "Ρόδος",
+   "p": "Νότιο Αιγαίο",
+   "o": "Δήμος Ρόδου",
+   "src": [
+    "https://www.rhodes.gr/se-christougenniatikous-rythmous-i-rodos-plousio-programma-ekdiloseon-gia-mikrous-kai-megalous/"
+   ],
+   "st": "ok",
+   "by": "auto",
+   "add": "2026-12-21",
+   "chk": "2026-12-21",
+   "h": []
+  },
+  {
    "id": "politis-chalkida-20261222",
    "c": "politis",
    "s": "2026-12-22T18:00",
@@ -3182,6 +3230,27 @@
    "h": []
   },
   {
+   "id": "synavl-peristeri-20261222",
+   "c": "synavl",
+   "s": "2026-12-22T19:00",
+   "lat": 38.015,
+   "lng": 23.6915,
+   "t": "Χριστουγεννιάτικη συναυλία με Γωγώ Τσαμπά και Κατερίνα Κολλιοπούλου",
+   "v": "Περιστέρι",
+   "d": "Δήμος Περιστερίου",
+   "pe": "Δυτικός Τομέας Αθηνών",
+   "p": "Αττική",
+   "o": "Δήμος Περιστερίου",
+   "src": [
+    "https://www.peristeri.gr/32959/to-peristeri-giortazei-ta-christoygenna-me-ena-ploysio-programma-ekdiloseon/"
+   ],
+   "st": "ok",
+   "by": "auto",
+   "add": "2026-12-21",
+   "chk": "2026-12-21",
+   "h": []
+  },
+  {
    "id": "synavl-xanthi-20261222",
    "c": "synavl",
    "s": "2026-12-22T19:00",
@@ -3287,6 +3356,27 @@
    "h": []
   },
   {
+   "id": "synavl-agiaparaskevi-20261222",
+   "c": "synavl",
+   "s": "2026-12-22T20:00",
+   "lat": 37.996,
+   "lng": 23.82,
+   "t": "Μουσική παράσταση «Αν ακούσεις τα παιδιά» στην Κεντρική Πλατεία",
+   "v": "Αγία Παρασκευή",
+   "d": "Δήμος Αγίας Παρασκευής",
+   "pe": "Βόρειος Τομέας Αθηνών",
+   "p": "Αττική",
+   "o": "Δήμος Αγίας Παρασκευής",
+   "src": [
+    "https://www.agiaparaskevi.gr/portal/o-dimos/programmata-gia-olous/magika-xristoygenna-stin-agia-paraskevi"
+   ],
+   "st": "ok",
+   "by": "auto",
+   "add": "2026-12-21",
+   "chk": "2026-12-21",
+   "h": []
+  },
+  {
    "id": "synavl-agrinio-20261222",
    "c": "synavl",
    "s": "2026-12-22T20:00",
@@ -3347,6 +3437,27 @@
    "by": "auto",
    "add": "2026-12-16",
    "chk": "2026-12-16",
+   "h": []
+  },
+  {
+   "id": "synavl-rodos-20261222",
+   "c": "synavl",
+   "s": "2026-12-22T21:00",
+   "lat": 36.4349,
+   "lng": 28.2176,
+   "t": "Συναυλία του Κωστή Μαραβέγια στο χριστουγεννιάτικο χωριό",
+   "v": "Ρόδος",
+   "d": "Δήμος Ρόδου",
+   "pe": "Ρόδος",
+   "p": "Νότιο Αιγαίο",
+   "o": "Δήμος Ρόδου",
+   "src": [
+    "https://www.rhodes.gr/se-christougenniatikous-rythmous-i-rodos-plousio-programma-ekdiloseon-gia-mikrous-kai-megalous/"
+   ],
+   "st": "ok",
+   "by": "auto",
+   "add": "2026-12-21",
+   "chk": "2026-12-21",
    "h": []
   },
   {
@@ -3477,6 +3588,27 @@
    "h": []
   },
   {
+   "id": "synavl-athina-20261223",
+   "c": "synavl",
+   "s": "2026-12-23T13:00",
+   "lat": 37.9755,
+   "lng": 23.7348,
+   "t": "Athens Big Band: δωρεάν συναυλία στην πλατεία Συντάγματος",
+   "v": "Αθήνα",
+   "d": "Δήμος Αθηναίων",
+   "pe": "Κεντρικός Τομέας Αθηνών",
+   "p": "Αττική",
+   "o": "Δήμος Αθηναίων",
+   "src": [
+    "https://www.cityofathens.gr/deltio-typoy/dimos-athinaion-okto-megales-synavlies-ta-christougenna-stin-athina/"
+   ],
+   "st": "ok",
+   "by": "auto",
+   "add": "2026-12-21",
+   "chk": "2026-12-21",
+   "h": []
+  },
+  {
    "id": "ethima-veroia-20261223",
    "c": "ethima",
    "s": "2026-12-23T16:00",
@@ -3538,6 +3670,27 @@
    "by": "auto",
    "add": "2026-12-04",
    "chk": "2026-12-04",
+   "h": []
+  },
+  {
+   "id": "paidikes-rodos-20261223",
+   "c": "paidikes",
+   "s": "2026-12-23T17:00",
+   "lat": 36.4349,
+   "lng": 28.2176,
+   "t": "Κουκλοθέατρο «Ο Ήλιος και ο Ποντικός» στο χριστουγεννιάτικο χωριό",
+   "v": "Ρόδος",
+   "d": "Δήμος Ρόδου",
+   "pe": "Ρόδος",
+   "p": "Νότιο Αιγαίο",
+   "o": "Δήμος Ρόδου",
+   "src": [
+    "https://www.rhodes.gr/se-christougenniatikous-rythmous-i-rodos-plousio-programma-ekdiloseon-gia-mikrous-kai-megalous/"
+   ],
+   "st": "ok",
+   "by": "auto",
+   "add": "2026-12-21",
+   "chk": "2026-12-21",
    "h": []
   },
   {
@@ -3689,6 +3842,27 @@
    "h": []
   },
   {
+   "id": "synavl-athina-20261223-b",
+   "c": "synavl",
+   "s": "2026-12-23T18:30",
+   "lat": 37.9755,
+   "lng": 23.7348,
+   "t": "Locomondo: δωρεάν συναυλία στην πλατεία Συντάγματος",
+   "v": "Αθήνα",
+   "d": "Δήμος Αθηναίων",
+   "pe": "Κεντρικός Τομέας Αθηνών",
+   "p": "Αττική",
+   "o": "Δήμος Αθηναίων",
+   "src": [
+    "https://www.cityofathens.gr/deltio-typoy/dimos-athinaion-okto-megales-synavlies-ta-christougenna-stin-athina/"
+   ],
+   "st": "ok",
+   "by": "auto",
+   "add": "2026-12-21",
+   "chk": "2026-12-21",
+   "h": []
+  },
+  {
    "id": "ethima-agiaparaskevi-20261223",
    "c": "ethima",
    "s": "2026-12-23T19:00",
@@ -3706,7 +3880,7 @@
    "st": "ok",
    "by": "org",
    "add": "2026-12-07",
-   "chk": "2026-12-07",
+   "chk": "2026-12-21",
    "h": []
   },
   {
@@ -4175,6 +4349,27 @@
    "h": []
   },
   {
+   "id": "synavl-athina-20261224",
+   "c": "synavl",
+   "s": "2026-12-24T12:00",
+   "lat": 37.9755,
+   "lng": 23.7348,
+   "t": "Πέτρος Κλαμπάνης: δωρεάν συναυλία στην πλατεία Συντάγματος",
+   "v": "Αθήνα",
+   "d": "Δήμος Αθηναίων",
+   "pe": "Κεντρικός Τομέας Αθηνών",
+   "p": "Αττική",
+   "o": "Δήμος Αθηναίων",
+   "src": [
+    "https://www.cityofathens.gr/deltio-typoy/dimos-athinaion-okto-megales-synavlies-ta-christougenna-stin-athina/"
+   ],
+   "st": "ok",
+   "by": "auto",
+   "add": "2026-12-21",
+   "chk": "2026-12-21",
+   "h": []
+  },
+  {
    "id": "synavl-kalampaka-20261224",
    "c": "synavl",
    "s": "2026-12-24T12:00",
@@ -4366,6 +4561,27 @@
    "h": []
   },
   {
+   "id": "synavl-athina-20261224-b",
+   "c": "synavl",
+   "s": "2026-12-24T18:30",
+   "lat": 37.9755,
+   "lng": 23.7348,
+   "t": "Πάνος Βλάχος: δωρεάν συναυλία στην πλατεία Συντάγματος",
+   "v": "Αθήνα",
+   "d": "Δήμος Αθηναίων",
+   "pe": "Κεντρικός Τομέας Αθηνών",
+   "p": "Αττική",
+   "o": "Δήμος Αθηναίων",
+   "src": [
+    "https://www.cityofathens.gr/deltio-typoy/dimos-athinaion-okto-megales-synavlies-ta-christougenna-stin-athina/"
+   ],
+   "st": "ok",
+   "by": "auto",
+   "add": "2026-12-21",
+   "chk": "2026-12-21",
+   "h": []
+  },
+  {
    "id": "theatro-preveza-20261224",
    "c": "theatro",
    "s": "2026-12-24T18:30",
@@ -4514,6 +4730,69 @@
    "h": []
   },
   {
+   "id": "ethima-rodos-20261225",
+   "c": "ethima",
+   "s": "2026-12-25T12:00",
+   "lat": 36.4349,
+   "lng": 28.2176,
+   "t": "Χριστουγεννιάτικα τραγούδια και κάλαντα στο χριστουγεννιάτικο χωριό",
+   "v": "Ρόδος",
+   "d": "Δήμος Ρόδου",
+   "pe": "Ρόδος",
+   "p": "Νότιο Αιγαίο",
+   "o": "Δήμος Ρόδου",
+   "src": [
+    "https://www.rhodes.gr/se-christougenniatikous-rythmous-i-rodos-plousio-programma-ekdiloseon-gia-mikrous-kai-megalous/"
+   ],
+   "st": "ok",
+   "by": "auto",
+   "add": "2026-12-21",
+   "chk": "2026-12-21",
+   "h": []
+  },
+  {
+   "id": "synavl-athina-20261225",
+   "c": "synavl",
+   "s": "2026-12-25T12:00",
+   "lat": 37.9755,
+   "lng": 23.7348,
+   "t": "Κουαρτέτο Σταύρου Λάντσια: μουσική Ennio Morricone στο Σύνταγμα",
+   "v": "Αθήνα",
+   "d": "Δήμος Αθηναίων",
+   "pe": "Κεντρικός Τομέας Αθηνών",
+   "p": "Αττική",
+   "o": "Δήμος Αθηναίων",
+   "src": [
+    "https://www.cityofathens.gr/deltio-typoy/dimos-athinaion-okto-megales-synavlies-ta-christougenna-stin-athina/"
+   ],
+   "st": "ok",
+   "by": "auto",
+   "add": "2026-12-21",
+   "chk": "2026-12-21",
+   "h": []
+  },
+  {
+   "id": "synavl-athina-20261225-b",
+   "c": "synavl",
+   "s": "2026-12-25T18:30",
+   "lat": 37.9755,
+   "lng": 23.7348,
+   "t": "Toni Sfinos & The Playmates: δωρεάν συναυλία στο Σύνταγμα",
+   "v": "Αθήνα",
+   "d": "Δήμος Αθηναίων",
+   "pe": "Κεντρικός Τομέας Αθηνών",
+   "p": "Αττική",
+   "o": "Δήμος Αθηναίων",
+   "src": [
+    "https://www.cityofathens.gr/deltio-typoy/dimos-athinaion-okto-megales-synavlies-ta-christougenna-stin-athina/"
+   ],
+   "st": "ok",
+   "by": "auto",
+   "add": "2026-12-21",
+   "chk": "2026-12-21",
+   "h": []
+  },
+  {
    "id": "synavl-drama-20261225",
    "c": "synavl",
    "s": "2026-12-25T19:00",
@@ -4535,6 +4814,27 @@
    "h": []
   },
   {
+   "id": "ethima-athina-20261226",
+   "c": "ethima",
+   "s": "2026-12-26",
+   "lat": 37.9799,
+   "lng": 23.7277,
+   "t": "«Νύχτα των Ευχών» με φαναράκια στην πλατεία Κοτζιά",
+   "v": "Αθήνα",
+   "d": "Δήμος Αθηναίων",
+   "pe": "Κεντρικός Τομέας Αθηνών",
+   "p": "Αττική",
+   "o": "Δήμος Αθηναίων",
+   "src": [
+    "https://www.cityofathens.gr/deltio-typoy/dimos-athinaion-christougenna-stin-athina-to-eortastiko-programma-tou-chorou-ton-asterion/"
+   ],
+   "st": "ok",
+   "by": "auto",
+   "add": "2026-12-21",
+   "chk": "2026-12-21",
+   "h": []
+  },
+  {
    "id": "politis-kastoria-20261226",
    "c": "politis",
    "s": "2026-12-26T11:00",
@@ -4553,6 +4853,27 @@
    "by": "auto",
    "add": "2026-12-09",
    "chk": "2026-12-16",
+   "h": []
+  },
+  {
+   "id": "paidikes-athina-20261226",
+   "c": "paidikes",
+   "s": "2026-12-26T12:00",
+   "lat": 37.9755,
+   "lng": 23.7348,
+   "t": "Kids Radio Banda: οικογενειακή ζωντανή παράσταση στο Σύνταγμα",
+   "v": "Αθήνα",
+   "d": "Δήμος Αθηναίων",
+   "pe": "Κεντρικός Τομέας Αθηνών",
+   "p": "Αττική",
+   "o": "Δήμος Αθηναίων",
+   "src": [
+    "https://www.cityofathens.gr/deltio-typoy/dimos-athinaion-okto-megales-synavlies-ta-christougenna-stin-athina/"
+   ],
+   "st": "ok",
+   "by": "auto",
+   "add": "2026-12-21",
+   "chk": "2026-12-21",
    "h": []
   },
   {
@@ -4679,7 +5000,28 @@
    "st": "ok",
    "by": "org",
    "add": "2026-12-07",
-   "chk": "2026-12-07",
+   "chk": "2026-12-21",
+   "h": []
+  },
+  {
+   "id": "synavl-peristeri-20261226",
+   "c": "synavl",
+   "s": "2026-12-26T18:30",
+   "lat": 38.015,
+   "lng": 23.6915,
+   "t": "Συναυλία των Group in Therapy στο Περιστέρι",
+   "v": "Περιστέρι",
+   "d": "Δήμος Περιστερίου",
+   "pe": "Δυτικός Τομέας Αθηνών",
+   "p": "Αττική",
+   "o": "Δήμος Περιστερίου",
+   "src": [
+    "https://www.peristeri.gr/32959/to-peristeri-giortazei-ta-christoygenna-me-ena-ploysio-programma-ekdiloseon/"
+   ],
+   "st": "ok",
+   "by": "auto",
+   "add": "2026-12-21",
+   "chk": "2026-12-21",
    "h": []
   },
   {
@@ -4789,6 +5131,27 @@
    "h": []
   },
   {
+   "id": "synavl-rodos-20261226",
+   "c": "synavl",
+   "s": "2026-12-26T21:00",
+   "lat": 36.4349,
+   "lng": 28.2176,
+   "t": "Συναυλία του Κώστα Ορφανίδη στο χριστουγεννιάτικο χωριό",
+   "v": "Ρόδος",
+   "d": "Δήμος Ρόδου",
+   "pe": "Ρόδος",
+   "p": "Νότιο Αιγαίο",
+   "o": "Δήμος Ρόδου",
+   "src": [
+    "https://www.rhodes.gr/se-christougenniatikous-rythmous-i-rodos-plousio-programma-ekdiloseon-gia-mikrous-kai-megalous/"
+   ],
+   "st": "ok",
+   "by": "auto",
+   "add": "2026-12-21",
+   "chk": "2026-12-21",
+   "h": []
+  },
+  {
    "id": "synavl-athina-20261227",
    "c": "synavl",
    "s": "2026-12-27",
@@ -4806,7 +5169,7 @@
    "st": "ok",
    "by": "org",
    "add": "2026-12-07",
-   "chk": "2026-12-07",
+   "chk": "2026-12-21",
    "h": []
   },
   {
@@ -5206,7 +5569,28 @@
    "st": "ok",
    "by": "org",
    "add": "2026-12-07",
-   "chk": "2026-12-07",
+   "chk": "2026-12-21",
+   "h": []
+  },
+  {
+   "id": "paidikes-rodos-20261227",
+   "c": "paidikes",
+   "s": "2026-12-27T18:00",
+   "lat": 36.4349,
+   "lng": 28.2176,
+   "t": "Παιδική παράσταση «Η Σταχτοπούτα των Χριστουγέννων»",
+   "v": "Ρόδος",
+   "d": "Δήμος Ρόδου",
+   "pe": "Ρόδος",
+   "p": "Νότιο Αιγαίο",
+   "o": "Δήμος Ρόδου",
+   "src": [
+    "https://www.rhodes.gr/se-christougenniatikous-rythmous-i-rodos-plousio-programma-ekdiloseon-gia-mikrous-kai-megalous/"
+   ],
+   "st": "ok",
+   "by": "auto",
+   "add": "2026-12-21",
+   "chk": "2026-12-21",
    "h": []
   },
   {
@@ -5270,7 +5654,7 @@
    "st": "ok",
    "by": "auto",
    "add": "2026-12-07",
-   "chk": "2026-12-07",
+   "chk": "2026-12-21",
    "h": []
   },
   {
@@ -5292,6 +5676,27 @@
    "by": "auto",
    "add": "2026-12-15",
    "chk": "2026-12-15",
+   "h": []
+  },
+  {
+   "id": "synavl-peristeri-20261227",
+   "c": "synavl",
+   "s": "2026-12-27T19:30",
+   "lat": 38.015,
+   "lng": 23.6915,
+   "t": "Συναυλία του Απόστολου Μελή στο Περιστέρι",
+   "v": "Περιστέρι",
+   "d": "Δήμος Περιστερίου",
+   "pe": "Δυτικός Τομέας Αθηνών",
+   "p": "Αττική",
+   "o": "Δήμος Περιστερίου",
+   "src": [
+    "https://www.peristeri.gr/32959/to-peristeri-giortazei-ta-christoygenna-me-ena-ploysio-programma-ekdiloseon/"
+   ],
+   "st": "ok",
+   "by": "auto",
+   "add": "2026-12-21",
+   "chk": "2026-12-21",
    "h": []
   },
   {
@@ -5592,6 +5997,27 @@
    "h": []
   },
   {
+   "id": "synavl-agiaparaskevi-20261228",
+   "c": "synavl",
+   "s": "2026-12-28T20:00",
+   "lat": 37.996,
+   "lng": 23.82,
+   "t": "Μουσική παράσταση «Μουσικό-παίζω και μαθαίνω» στην Κεντρική Πλατεία",
+   "v": "Αγία Παρασκευή",
+   "d": "Δήμος Αγίας Παρασκευής",
+   "pe": "Βόρειος Τομέας Αθηνών",
+   "p": "Αττική",
+   "o": "Δήμος Αγίας Παρασκευής",
+   "src": [
+    "https://www.agiaparaskevi.gr/portal/o-dimos/programmata-gia-olous/magika-xristoygenna-stin-agia-paraskevi"
+   ],
+   "st": "ok",
+   "by": "auto",
+   "add": "2026-12-21",
+   "chk": "2026-12-21",
+   "h": []
+  },
+  {
    "id": "synavl-irakleio-20261228",
    "c": "synavl",
    "s": "2026-12-28T20:00",
@@ -5635,6 +6061,27 @@
    "h": []
   },
   {
+   "id": "synavl-rodos-20261228",
+   "c": "synavl",
+   "s": "2026-12-28T21:00",
+   "lat": 36.4349,
+   "lng": 28.2176,
+   "t": "Συναυλία της Ρίας Ελληνίδου στο χριστουγεννιάτικο χωριό",
+   "v": "Ρόδος",
+   "d": "Δήμος Ρόδου",
+   "pe": "Ρόδος",
+   "p": "Νότιο Αιγαίο",
+   "o": "Δήμος Ρόδου",
+   "src": [
+    "https://www.rhodes.gr/se-christougenniatikous-rythmous-i-rodos-plousio-programma-ekdiloseon-gia-mikrous-kai-megalous/"
+   ],
+   "st": "ok",
+   "by": "auto",
+   "add": "2026-12-21",
+   "chk": "2026-12-21",
+   "h": []
+  },
+  {
    "id": "synavl-athina-20261229",
    "c": "synavl",
    "s": "2026-12-29",
@@ -5653,7 +6100,7 @@
    "st": "ok",
    "by": "org",
    "add": "2026-12-07",
-   "chk": "2026-12-07",
+   "chk": "2026-12-21",
    "h": []
   },
   {
@@ -5851,6 +6298,27 @@
    "h": []
   },
   {
+   "id": "glenti-peristeri-20261229",
+   "c": "glenti",
+   "s": "2026-12-29T19:00",
+   "lat": 38.015,
+   "lng": 23.6915,
+   "t": "«Πάμε πανηγύρι»: γιορτινό γλέντι με τη Βούλα Ρεφενέ",
+   "v": "Περιστέρι",
+   "d": "Δήμος Περιστερίου",
+   "pe": "Δυτικός Τομέας Αθηνών",
+   "p": "Αττική",
+   "o": "Δήμος Περιστερίου",
+   "src": [
+    "https://www.peristeri.gr/32959/to-peristeri-giortazei-ta-christoygenna-me-ena-ploysio-programma-ekdiloseon/"
+   ],
+   "st": "ok",
+   "by": "auto",
+   "add": "2026-12-21",
+   "chk": "2026-12-21",
+   "h": []
+  },
+  {
    "id": "paidikes-farsala-20261229",
    "c": "paidikes",
    "s": "2026-12-29T19:00",
@@ -5974,7 +6442,7 @@
    "st": "ok",
    "by": "org",
    "add": "2026-12-07",
-   "chk": "2026-12-07",
+   "chk": "2026-12-21",
    "h": []
   },
   {
@@ -6059,7 +6527,7 @@
    "st": "ok",
    "by": "org",
    "add": "2026-12-07",
-   "chk": "2026-12-07",
+   "chk": "2026-12-21",
    "h": []
   },
   {
@@ -6168,6 +6636,27 @@
    "h": []
   },
   {
+   "id": "theatro-rodos-20261230",
+   "c": "theatro",
+   "s": "2026-12-30T17:00",
+   "lat": 36.4349,
+   "lng": 28.2176,
+   "t": "Μουσικοθεατρική παράσταση «Χριστούγεννα την Εποχή του Δράκου»",
+   "v": "Ρόδος",
+   "d": "Δήμος Ρόδου",
+   "pe": "Ρόδος",
+   "p": "Νότιο Αιγαίο",
+   "o": "Δήμος Ρόδου",
+   "src": [
+    "https://www.rhodes.gr/se-christougenniatikous-rythmous-i-rodos-plousio-programma-ekdiloseon-gia-mikrous-kai-megalous/"
+   ],
+   "st": "ok",
+   "by": "auto",
+   "add": "2026-12-21",
+   "chk": "2026-12-21",
+   "h": []
+  },
+  {
    "id": "athlit-peristeri-20261230",
    "c": "athlit",
    "s": "2026-12-30T17:30",
@@ -6185,7 +6674,7 @@
    "st": "ok",
    "by": "org",
    "add": "2026-12-07",
-   "chk": "2026-12-07",
+   "chk": "2026-12-21",
    "h": []
   },
   {
@@ -6395,6 +6884,48 @@
    "by": "auto",
    "add": "2026-12-17",
    "chk": "2026-12-17",
+   "h": []
+  },
+  {
+   "id": "synavl-rodos-20261230",
+   "c": "synavl",
+   "s": "2026-12-30T21:00",
+   "lat": 36.4349,
+   "lng": 28.2176,
+   "t": "Συναυλία με Νίκο Γιάννου, Αντώνη Σιγανό και Δημήτρη Κουγκρά",
+   "v": "Ρόδος",
+   "d": "Δήμος Ρόδου",
+   "pe": "Ρόδος",
+   "p": "Νότιο Αιγαίο",
+   "o": "Δήμος Ρόδου",
+   "src": [
+    "https://www.rhodes.gr/se-christougenniatikous-rythmous-i-rodos-plousio-programma-ekdiloseon-gia-mikrous-kai-megalous/"
+   ],
+   "st": "ok",
+   "by": "auto",
+   "add": "2026-12-21",
+   "chk": "2026-12-21",
+   "h": []
+  },
+  {
+   "id": "ethima-ermoupoli-20261231",
+   "c": "ethima",
+   "s": "2026-12-31",
+   "lat": 37.4447,
+   "lng": 24.942,
+   "t": "Το έθιμο «Καραβάκι» στους δρόμους της Ερμούπολης",
+   "v": "Ερμούπολη",
+   "d": "Δήμος Σύρου-Ερμούπολης",
+   "pe": "Σύρος",
+   "p": "Νότιο Αιγαίο",
+   "o": "Δήμος Σύρου-Ερμούπολης",
+   "src": [
+    "https://apollontheater.gr/%CE%BC%CE%B1%CE%B6%CE%AF-%CF%80%CE%B9%CE%BF-%CF%86%CF%89%CF%84%CE%B5%CE%B9%CE%BD%CE%AC/"
+   ],
+   "st": "ok",
+   "by": "auto",
+   "add": "2026-12-21",
+   "chk": "2026-12-21",
    "h": []
   },
   {
@@ -6650,6 +7181,27 @@
    "h": []
   },
   {
+   "id": "synavl-athina-20261231",
+   "c": "synavl",
+   "s": "2026-12-31T23:00",
+   "lat": 37.9755,
+   "lng": 23.7348,
+   "t": "Υποδοχή του νέου έτους με συναυλία στην πλατεία Συντάγματος",
+   "v": "Αθήνα",
+   "d": "Δήμος Αθηναίων",
+   "pe": "Κεντρικός Τομέας Αθηνών",
+   "p": "Αττική",
+   "o": "Δήμος Αθηναίων",
+   "src": [
+    "https://www.cityofathens.gr/deltio-typoy/dimos-athinaion-christougenna-stin-athina-to-eortastiko-programma-tou-chorou-ton-asterion/"
+   ],
+   "st": "ok",
+   "by": "auto",
+   "add": "2026-12-21",
+   "chk": "2026-12-21",
+   "h": []
+  },
+  {
    "id": "synavl-kastoria-20261231",
    "c": "synavl",
    "s": "2026-12-31T23:00",
@@ -6668,6 +7220,27 @@
    "by": "auto",
    "add": "2026-12-09",
    "chk": "2026-12-16",
+   "h": []
+  },
+  {
+   "id": "synavl-rodos-20261231",
+   "c": "synavl",
+   "s": "2026-12-31T23:00",
+   "lat": 36.4349,
+   "lng": 28.2176,
+   "t": "Υποδοχή του νέου έτους με ζωντανή μουσική στο χριστουγεννιάτικο χωριό",
+   "v": "Ρόδος",
+   "d": "Δήμος Ρόδου",
+   "pe": "Ρόδος",
+   "p": "Νότιο Αιγαίο",
+   "o": "Δήμος Ρόδου",
+   "src": [
+    "https://www.rhodes.gr/se-christougenniatikous-rythmous-i-rodos-plousio-programma-ekdiloseon-gia-mikrous-kai-megalous/"
+   ],
+   "st": "ok",
+   "by": "auto",
+   "add": "2026-12-21",
+   "chk": "2026-12-21",
    "h": []
   },
   {
@@ -6754,6 +7327,27 @@
    "by": "auto",
    "add": "2026-12-16",
    "chk": "2026-12-16",
+   "h": []
+  },
+  {
+   "id": "paidikes-rodos-20270101",
+   "c": "paidikes",
+   "s": "2027-01-01T18:00",
+   "lat": 36.4349,
+   "lng": 28.2176,
+   "t": "Παιδική παράσταση «Η Κοκκινοσκουφίτσα και ο Λιχούδης Λύκος»",
+   "v": "Ρόδος",
+   "d": "Δήμος Ρόδου",
+   "pe": "Ρόδος",
+   "p": "Νότιο Αιγαίο",
+   "o": "Δήμος Ρόδου",
+   "src": [
+    "https://www.rhodes.gr/se-christougenniatikous-rythmous-i-rodos-plousio-programma-ekdiloseon-gia-mikrous-kai-megalous/"
+   ],
+   "st": "ok",
+   "by": "auto",
+   "add": "2026-12-21",
+   "chk": "2026-12-21",
    "h": []
   },
   {
@@ -6942,7 +7536,7 @@
    "st": "ok",
    "by": "org",
    "add": "2026-12-07",
-   "chk": "2026-12-07",
+   "chk": "2026-12-21",
    "h": []
   },
   {
@@ -6964,6 +7558,27 @@
    "by": "auto",
    "add": "2026-12-16",
    "chk": "2026-12-16",
+   "h": []
+  },
+  {
+   "id": "ethima-ermoupoli-20270105",
+   "c": "ethima",
+   "s": "2027-01-05",
+   "lat": 37.4447,
+   "lng": 24.942,
+   "t": "Το έθιμο των «Φώτων» στους δρόμους της Ερμούπολης",
+   "v": "Ερμούπολη",
+   "d": "Δήμος Σύρου-Ερμούπολης",
+   "pe": "Σύρος",
+   "p": "Νότιο Αιγαίο",
+   "o": "Δήμος Σύρου-Ερμούπολης",
+   "src": [
+    "https://apollontheater.gr/%CE%BC%CE%B1%CE%B6%CE%AF-%CF%80%CE%B9%CE%BF-%CF%86%CF%89%CF%84%CE%B5%CE%B9%CE%BD%CE%AC/"
+   ],
+   "st": "ok",
+   "by": "auto",
+   "add": "2026-12-21",
+   "chk": "2026-12-21",
    "h": []
   },
   {
@@ -7133,6 +7748,27 @@
    "by": "auto",
    "add": "2026-11-19",
    "chk": "2026-11-19",
+   "h": []
+  },
+  {
+   "id": "synavl-rodos-20270106",
+   "c": "synavl",
+   "s": "2027-01-06T20:00",
+   "lat": 36.4349,
+   "lng": 28.2176,
+   "t": "Συναυλία των Passengers ανήμερα των Θεοφανείων",
+   "v": "Ρόδος",
+   "d": "Δήμος Ρόδου",
+   "pe": "Ρόδος",
+   "p": "Νότιο Αιγαίο",
+   "o": "Δήμος Ρόδου",
+   "src": [
+    "https://www.rhodes.gr/se-christougenniatikous-rythmous-i-rodos-plousio-programma-ekdiloseon-gia-mikrous-kai-megalous/"
+   ],
+   "st": "ok",
+   "by": "auto",
+   "add": "2026-12-21",
+   "chk": "2026-12-21",
    "h": []
   },
   {

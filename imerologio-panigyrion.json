@@ -1515,6 +1515,91 @@
    ],
    "o": "Δήμος Ηρακλείου",
    "last": 2026
+  },
+  "glenti-peristeri-20261229": {
+   "t": "«Πάμε πανηγύρι»: γιορτινό γλέντι με τη Βούλα Ρεφενέ",
+   "c": "glenti",
+   "v": "Περιστέρι",
+   "d": "Δήμος Περιστερίου",
+   "pe": "Δυτικός Τομέας Αθηνών",
+   "p": "Αττική",
+   "lat": 38.015,
+   "lng": 23.6915,
+   "time": "19:00",
+   "rule": "12-29",
+   "src": [
+    "https://www.peristeri.gr/32959/to-peristeri-giortazei-ta-christoygenna-me-ena-ploysio-programma-ekdiloseon/"
+   ],
+   "o": "Δήμος Περιστερίου",
+   "last": 2026
+  },
+  "ethima-athina-20261226": {
+   "t": "«Νύχτα των Ευχών» με φαναράκια στην πλατεία Κοτζιά",
+   "c": "ethima",
+   "v": "Αθήνα",
+   "d": "Δήμος Αθηναίων",
+   "pe": "Κεντρικός Τομέας Αθηνών",
+   "p": "Αττική",
+   "lat": 37.9799,
+   "lng": 23.7277,
+   "time": "",
+   "rule": "12-26",
+   "src": [
+    "https://www.cityofathens.gr/deltio-typoy/dimos-athinaion-christougenna-stin-athina-to-eortastiko-programma-tou-chorou-ton-asterion/"
+   ],
+   "o": "Δήμος Αθηναίων",
+   "last": 2026
+  },
+  "ethima-rodos-20261225": {
+   "t": "Χριστουγεννιάτικα τραγούδια και κάλαντα στο χριστουγεννιάτικο χωριό",
+   "c": "ethima",
+   "v": "Ρόδος",
+   "d": "Δήμος Ρόδου",
+   "pe": "Ρόδος",
+   "p": "Νότιο Αιγαίο",
+   "lat": 36.4349,
+   "lng": 28.2176,
+   "time": "12:00",
+   "rule": "12-25",
+   "src": [
+    "https://www.rhodes.gr/se-christougenniatikous-rythmous-i-rodos-plousio-programma-ekdiloseon-gia-mikrous-kai-megalous/"
+   ],
+   "o": "Δήμος Ρόδου",
+   "last": 2026
+  },
+  "ethima-ermoupoli-20261231": {
+   "t": "Το έθιμο «Καραβάκι» στους δρόμους της Ερμούπολης",
+   "c": "ethima",
+   "v": "Ερμούπολη",
+   "d": "Δήμος Σύρου-Ερμούπολης",
+   "pe": "Σύρος",
+   "p": "Νότιο Αιγαίο",
+   "lat": 37.4447,
+   "lng": 24.942,
+   "time": "",
+   "rule": "12-31",
+   "src": [
+    "https://apollontheater.gr/%CE%BC%CE%B1%CE%B6%CE%AF-%CF%80%CE%B9%CE%BF-%CF%86%CF%89%CF%84%CE%B5%CE%B9%CE%BD%CE%AC/"
+   ],
+   "o": "Δήμος Σύρου-Ερμούπολης",
+   "last": 2026
+  },
+  "ethima-ermoupoli-20270105": {
+   "t": "Το έθιμο των «Φώτων» στους δρόμους της Ερμούπολης",
+   "c": "ethima",
+   "v": "Ερμούπολη",
+   "d": "Δήμος Σύρου-Ερμούπολης",
+   "pe": "Σύρος",
+   "p": "Νότιο Αιγαίο",
+   "lat": 37.4447,
+   "lng": 24.942,
+   "time": "",
+   "rule": "01-05",
+   "src": [
+    "https://apollontheater.gr/%CE%BC%CE%B1%CE%B6%CE%AF-%CF%80%CE%B9%CE%BF-%CF%86%CF%89%CF%84%CE%B5%CE%B9%CE%BD%CE%AC/"
+   ],
+   "o": "Δήμος Σύρου-Ερμούπολης",
+   "last": 2027
   }
  }
 }
