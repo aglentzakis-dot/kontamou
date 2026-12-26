@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "source": "Δημόσιες πηγές (Δήμοι, σύλλογοι, ανοιχτά δεδομένα) — με δικά μας λόγια και σύνδεσμο προς την πηγή",
  "items": [
   {
@@ -516,7 +516,7 @@
    "st": "ok",
    "by": "auto",
    "add": "2026-12-05",
-   "chk": "2026-12-05",
+   "chk": "2026-12-26",
    "h": []
   },
   {
@@ -1619,12 +1619,13 @@
    "p": "Βόρειο Αιγαίο",
    "o": "Πολιτιστικός Σύλλογος Πυθαγορείου «Ο Λυκούργος»",
    "src": [
-    "https://islandofsamos.gr/epikairopoiimeno-programma-eortasti/"
+    "https://islandofsamos.gr/epikairopoiimeno-programma-eortasti/",
+    "https://islandofsamos.gr/programma-eortastikon-ekdiloseon-chr-3/"
    ],
    "st": "ok",
    "by": "auto",
    "add": "2026-12-05",
-   "chk": "2026-12-19",
+   "chk": "2026-12-26",
    "h": []
   },
   {
@@ -2082,12 +2083,13 @@
    "p": "Βόρειο Αιγαίο",
    "o": "Ενιαίος Οινοποιητικός Αγροτικός Συνεταιρισμός Σάμου",
    "src": [
-    "https://islandofsamos.gr/epikairopoiimeno-programma-eortasti/"
+    "https://islandofsamos.gr/epikairopoiimeno-programma-eortasti/",
+    "https://islandofsamos.gr/programma-eortastikon-ekdiloseon-chr-3/"
    ],
    "st": "ok",
    "by": "auto",
    "add": "2026-12-05",
-   "chk": "2026-12-19",
+   "chk": "2026-12-26",
    "h": []
   },
   {
@@ -3671,12 +3673,13 @@
    "p": "Βόρειο Αιγαίο",
    "o": "Δήμος Ανατολικής Σάμου",
    "src": [
-    "https://islandofsamos.gr/epikairopoiimeno-programma-eortasti/"
+    "https://islandofsamos.gr/epikairopoiimeno-programma-eortasti/",
+    "https://islandofsamos.gr/programma-eortastikon-ekdiloseon-chr-3/"
    ],
    "st": "ok",
    "by": "auto",
    "add": "2026-12-05",
-   "chk": "2026-12-19",
+   "chk": "2026-12-26",
    "h": []
   },
   {
@@ -3776,12 +3779,13 @@
    "p": "Βόρειο Αιγαίο",
    "o": "Δήμος Ανατολικής Σάμου",
    "src": [
-    "https://islandofsamos.gr/epikairopoiimeno-programma-eortasti/"
+    "https://islandofsamos.gr/epikairopoiimeno-programma-eortasti/",
+    "https://islandofsamos.gr/programma-eortastikon-ekdiloseon-chr-3/"
    ],
    "st": "ok",
    "by": "auto",
    "add": "2026-12-05",
-   "chk": "2026-12-19",
+   "chk": "2026-12-26",
    "h": []
   },
   {
@@ -4139,6 +4143,26 @@
    "by": "auto",
    "add": "2026-12-16",
    "chk": "2026-12-16",
+   "h": []
+  },
+  {
+   "id": "ethima-samos-20270101",
+   "c": "ethima",
+   "s": "2027-01-01T12:00",
+   "lat": 37.75458,
+   "lng": 26.97864,
+   "t": "Πρωτοχρονιάτικη κοπή βασιλόπιτας με κέρασμα στο Δημαρχιακό Μέγαρο",
+   "v": "Σάμος",
+   "d": "Δήμος Ανατολικής Σάμου",
+   "pe": "Σάμος",
+   "p": "Βόρειο Αιγαίο",
+   "src": [
+    "https://islandofsamos.gr/programma-eortastikon-ekdiloseon-chr-3/"
+   ],
+   "st": "ok",
+   "by": "auto",
+   "add": "2026-12-26",
+   "chk": "2026-12-26",
    "h": []
   },
   {

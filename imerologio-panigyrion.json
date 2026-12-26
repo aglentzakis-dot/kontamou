@@ -370,7 +370,8 @@
    "time": "18:00",
    "rule": "12-26",
    "src": [
-    "https://islandofsamos.gr/epikairopoiimeno-programma-eortasti/"
+    "https://islandofsamos.gr/epikairopoiimeno-programma-eortasti/",
+    "https://islandofsamos.gr/programma-eortastikon-ekdiloseon-chr-3/"
    ],
    "o": "Πολιτιστικός Σύλλογος Πυθαγορείου «Ο Λυκούργος»",
    "last": 2026
@@ -1685,6 +1686,23 @@
    ],
    "o": "Δήμος Ξάνθης",
    "last": 2026
+  },
+  "ethima-samos-20270101": {
+   "t": "Πρωτοχρονιάτικη κοπή βασιλόπιτας με κέρασμα στο Δημαρχιακό Μέγαρο",
+   "c": "ethima",
+   "v": "Σάμος",
+   "d": "Δήμος Ανατολικής Σάμου",
+   "pe": "Σάμος",
+   "p": "Βόρειο Αιγαίο",
+   "lat": 37.75458,
+   "lng": 26.97864,
+   "time": "12:00",
+   "rule": "01-01",
+   "src": [
+    "https://islandofsamos.gr/programma-eortastikon-ekdiloseon-chr-3/"
+   ],
+   "o": "",
+   "last": 2027
   }
  }
 }
