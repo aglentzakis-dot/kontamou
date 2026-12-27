@@ -763,69 +763,6 @@
    "h": []
   },
   {
-   "id": "politis-kastoria-20261225",
-   "c": "politis",
-   "s": "2026-12-25T11:00",
-   "lat": 40.5192,
-   "lng": 21.2687,
-   "t": "Περίπατος δίπλα στη λίμνη, με σημείο συνάντησης το καραβάκι «Ολυμπία»",
-   "v": "Καστοριά",
-   "d": "Δήμος Καστοριάς",
-   "pe": "Καστοριά",
-   "p": "Δυτική Μακεδονία",
-   "o": "Δήμος Καστοριάς",
-   "src": [
-    "https://kastoria.gov.gr/eortastiko-programma-8-me-8-8-dekemvriou-2026-8-ianouariou-2027/"
-   ],
-   "st": "ok",
-   "by": "auto",
-   "add": "2026-12-16",
-   "chk": "2026-12-16",
-   "h": []
-  },
-  {
-   "id": "ethima-rodos-20261225",
-   "c": "ethima",
-   "s": "2026-12-25T12:00",
-   "lat": 36.4349,
-   "lng": 28.2176,
-   "t": "Χριστουγεννιάτικα τραγούδια και κάλαντα στο χριστουγεννιάτικο χωριό",
-   "v": "Ρόδος",
-   "d": "Δήμος Ρόδου",
-   "pe": "Ρόδος",
-   "p": "Νότιο Αιγαίο",
-   "o": "Δήμος Ρόδου",
-   "src": [
-    "https://www.rhodes.gr/se-christougenniatikous-rythmous-i-rodos-plousio-programma-ekdiloseon-gia-mikrous-kai-megalous/"
-   ],
-   "st": "ok",
-   "by": "auto",
-   "add": "2026-12-21",
-   "chk": "2026-12-21",
-   "h": []
-  },
-  {
-   "id": "synavl-athina-20261225",
-   "c": "synavl",
-   "s": "2026-12-25T12:00",
-   "lat": 37.9755,
-   "lng": 23.7348,
-   "t": "Κουαρτέτο Σταύρου Λάντσια: μουσική Ennio Morricone στο Σύνταγμα",
-   "v": "Αθήνα",
-   "d": "Δήμος Αθηναίων",
-   "pe": "Κεντρικός Τομέας Αθηνών",
-   "p": "Αττική",
-   "o": "Δήμος Αθηναίων",
-   "src": [
-    "https://www.cityofathens.gr/deltio-typoy/dimos-athinaion-okto-megales-synavlies-ta-christougenna-stin-athina/"
-   ],
-   "st": "ok",
-   "by": "auto",
-   "add": "2026-12-21",
-   "chk": "2026-12-21",
-   "h": []
-  },
-  {
    "id": "paidikes-serres-20261225",
    "c": "paidikes",
    "s": "2026-12-25T18:00",
@@ -845,48 +782,6 @@
    "by": "org",
    "add": "2026-12-22",
    "chk": "2026-12-22",
-   "h": []
-  },
-  {
-   "id": "synavl-athina-20261225-b",
-   "c": "synavl",
-   "s": "2026-12-25T18:30",
-   "lat": 37.9755,
-   "lng": 23.7348,
-   "t": "Toni Sfinos & The Playmates: δωρεάν συναυλία στο Σύνταγμα",
-   "v": "Αθήνα",
-   "d": "Δήμος Αθηναίων",
-   "pe": "Κεντρικός Τομέας Αθηνών",
-   "p": "Αττική",
-   "o": "Δήμος Αθηναίων",
-   "src": [
-    "https://www.cityofathens.gr/deltio-typoy/dimos-athinaion-okto-megales-synavlies-ta-christougenna-stin-athina/"
-   ],
-   "st": "ok",
-   "by": "auto",
-   "add": "2026-12-21",
-   "chk": "2026-12-21",
-   "h": []
-  },
-  {
-   "id": "synavl-drama-20261225",
-   "c": "synavl",
-   "s": "2026-12-25T19:00",
-   "lat": 41.14788,
-   "lng": 24.14565,
-   "t": "Χριστουγεννιάτικη συναυλία με τον Άγγελο Χαρίσκο στην Ονειρούπολη",
-   "v": "Δράμα",
-   "d": "Δήμος Δράμας",
-   "pe": "Δράμα",
-   "p": "Ανατολική Μακεδονία και Θράκη",
-   "o": "Δήμος Δράμας",
-   "src": [
-    "https://dimos-dramas.gr/wp-content/uploads/2026/11/oneiroupoli-programma-2026-2027-1.pdf"
-   ],
-   "st": "ok",
-   "by": "org",
-   "add": "2026-12-01",
-   "chk": "2026-12-01",
    "h": []
   },
   {
