@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "source": "Δημόσιες πηγές (Δήμοι, σύλλογοι, ανοιχτά δεδομένα) — με δικά μας λόγια και σύνδεσμο προς την πηγή",
  "items": [
   {
@@ -114,7 +114,7 @@
    "st": "ok",
    "by": "auto",
    "add": "2026-12-08",
-   "chk": "2026-12-22",
+   "chk": "2026-12-29",
    "h": []
   },
   {
@@ -132,12 +132,13 @@
    "e": "2027-01-07",
    "src": [
     "https://www.serres.gr/wp-content/uploads/2026/12/%CE%A0%CF%81%CF%8C%CE%B3%CF%81%CE%B1%CE%BC%CE%BC%CE%B1-%CE%A0%CE%BF%CE%BB%CE%B9%CF%84%CE%B5%CE%AF%CE%B1-%CF%84%CF%89%CE%BD-%CE%95%CF%85%CF%87%CF%8E%CE%BD-2026-2027.pdf",
-    "https://www.serres.gr/i-politeia-ton-eychon-epistrefei-pio-magiki-apo-pote-paroysiastike-to-programma-ton-christoygenniatikon-ekdiloseon/"
+    "https://www.serres.gr/i-politeia-ton-eychon-epistrefei-pio-magiki-apo-pote-paroysiastike-to-programma-ton-christoygenniatikon-ekdiloseon/",
+    "https://www.serres.gr/to-analytiko-programma-tis-politeias-ton-eychon-2/"
    ],
    "st": "ok",
    "by": "org",
    "add": "2026-12-15",
-   "chk": "2026-12-22",
+   "chk": "2026-12-29",
    "h": []
   },
   {
@@ -1969,7 +1970,7 @@
    "st": "ok",
    "by": "org",
    "add": "2026-12-15",
-   "chk": "2026-12-22",
+   "chk": "2026-12-29",
    "h": []
   },
   {
@@ -2534,12 +2535,13 @@
    "p": "Κεντρική Μακεδονία",
    "o": "Εμπορικός Σύλλογος Νομού Σερρών",
    "src": [
-    "https://www.serres.gr/wp-content/uploads/2026/12/%CE%A0%CF%81%CF%8C%CE%B3%CF%81%CE%B1%CE%BC%CE%BC%CE%B1-%CE%A0%CE%BF%CE%BB%CE%B9%CF%84%CE%B5%CE%AF%CE%B1-%CF%84%CF%89%CE%BD-%CE%95%CF%85%CF%87%CF%8E%CE%BD-2026-2027.pdf"
+    "https://www.serres.gr/wp-content/uploads/2026/12/%CE%A0%CF%81%CF%8C%CE%B3%CF%81%CE%B1%CE%BC%CE%BC%CE%B1-%CE%A0%CE%BF%CE%BB%CE%B9%CF%84%CE%B5%CE%AF%CE%B1-%CF%84%CF%89%CE%BD-%CE%95%CF%85%CF%87%CF%8E%CE%BD-2026-2027.pdf",
+    "https://www.serres.gr/to-analytiko-programma-tis-politeias-ton-eychon-2/"
    ],
    "st": "ok",
    "by": "auto",
    "add": "2026-12-22",
-   "chk": "2026-12-22",
+   "chk": "2026-12-29",
    "h": []
   },
   {
@@ -2772,7 +2774,7 @@
    "st": "ok",
    "by": "org",
    "add": "2026-12-22",
-   "chk": "2026-12-22",
+   "chk": "2026-12-29",
    "h": []
   },
   {
@@ -2982,7 +2984,7 @@
    "st": "ok",
    "by": "org",
    "add": "2026-12-15",
-   "chk": "2026-12-22",
+   "chk": "2026-12-29",
    "h": []
   },
   {
@@ -3281,12 +3283,13 @@
    "p": "Κεντρική Μακεδονία",
    "o": "Δήμος Σερρών",
    "src": [
-    "https://www.serres.gr/wp-content/uploads/2026/12/%CE%A0%CF%81%CF%8C%CE%B3%CF%81%CE%B1%CE%BC%CE%BC%CE%B1-%CE%A0%CE%BF%CE%BB%CE%B9%CF%84%CE%B5%CE%AF%CE%B1-%CF%84%CF%89%CE%BD-%CE%95%CF%85%CF%87%CF%8E%CE%BD-2026-2027.pdf"
+    "https://www.serres.gr/wp-content/uploads/2026/12/%CE%A0%CF%81%CF%8C%CE%B3%CF%81%CE%B1%CE%BC%CE%BC%CE%B1-%CE%A0%CE%BF%CE%BB%CE%B9%CF%84%CE%B5%CE%AF%CE%B1-%CF%84%CF%89%CE%BD-%CE%95%CF%85%CF%87%CF%8E%CE%BD-2026-2027.pdf",
+    "https://www.serres.gr/to-analytiko-programma-tis-politeias-ton-eychon-2/"
    ],
    "st": "ok",
    "by": "org",
    "add": "2026-12-15",
-   "chk": "2026-12-22",
+   "chk": "2026-12-29",
    "h": []
   },
   {
@@ -3302,12 +3305,13 @@
    "p": "Κεντρική Μακεδονία",
    "o": "Δήμος Σερρών",
    "src": [
-    "https://www.serres.gr/wp-content/uploads/2026/12/%CE%A0%CF%81%CF%8C%CE%B3%CF%81%CE%B1%CE%BC%CE%BC%CE%B1-%CE%A0%CE%BF%CE%BB%CE%B9%CF%84%CE%B5%CE%AF%CE%B1-%CF%84%CF%89%CE%BD-%CE%95%CF%85%CF%87%CF%8E%CE%BD-2026-2027.pdf"
+    "https://www.serres.gr/wp-content/uploads/2026/12/%CE%A0%CF%81%CF%8C%CE%B3%CF%81%CE%B1%CE%BC%CE%BC%CE%B1-%CE%A0%CE%BF%CE%BB%CE%B9%CF%84%CE%B5%CE%AF%CE%B1-%CF%84%CF%89%CE%BD-%CE%95%CF%85%CF%87%CF%8E%CE%BD-2026-2027.pdf",
+    "https://www.serres.gr/to-analytiko-programma-tis-politeias-ton-eychon-2/"
    ],
    "st": "ok",
    "by": "org",
    "add": "2026-12-22",
-   "chk": "2026-12-22",
+   "chk": "2026-12-29",
    "h": []
   },
   {
@@ -3387,12 +3391,13 @@
    "p": "Κεντρική Μακεδονία",
    "o": "Δήμος Σερρών",
    "src": [
-    "https://www.serres.gr/wp-content/uploads/2026/12/%CE%A0%CF%81%CF%8C%CE%B3%CF%81%CE%B1%CE%BC%CE%BC%CE%B1-%CE%A0%CE%BF%CE%BB%CE%B9%CF%84%CE%B5%CE%AF%CE%B1-%CF%84%CF%89%CE%BD-%CE%95%CF%85%CF%87%CF%8E%CE%BD-2026-2027.pdf"
+    "https://www.serres.gr/wp-content/uploads/2026/12/%CE%A0%CF%81%CF%8C%CE%B3%CF%81%CE%B1%CE%BC%CE%BC%CE%B1-%CE%A0%CE%BF%CE%BB%CE%B9%CF%84%CE%B5%CE%AF%CE%B1-%CF%84%CF%89%CE%BD-%CE%95%CF%85%CF%87%CF%8E%CE%BD-2026-2027.pdf",
+    "https://www.serres.gr/to-analytiko-programma-tis-politeias-ton-eychon-2/"
    ],
    "st": "ok",
    "by": "org",
    "add": "2026-12-22",
-   "chk": "2026-12-22",
+   "chk": "2026-12-29",
    "h": []
   },
   {
@@ -3471,12 +3476,13 @@
    "p": "Κεντρική Μακεδονία",
    "o": "Δήμος Σερρών",
    "src": [
-    "https://www.serres.gr/wp-content/uploads/2026/12/%CE%A0%CF%81%CF%8C%CE%B3%CF%81%CE%B1%CE%BC%CE%BC%CE%B1-%CE%A0%CE%BF%CE%BB%CE%B9%CF%84%CE%B5%CE%AF%CE%B1-%CF%84%CF%89%CE%BD-%CE%95%CF%85%CF%87%CF%8E%CE%BD-2026-2027.pdf"
+    "https://www.serres.gr/wp-content/uploads/2026/12/%CE%A0%CF%81%CF%8C%CE%B3%CF%81%CE%B1%CE%BC%CE%BC%CE%B1-%CE%A0%CE%BF%CE%BB%CE%B9%CF%84%CE%B5%CE%AF%CE%B1-%CF%84%CF%89%CE%BD-%CE%95%CF%85%CF%87%CF%8E%CE%BD-2026-2027.pdf",
+    "https://www.serres.gr/to-analytiko-programma-tis-politeias-ton-eychon-2/"
    ],
    "st": "ok",
    "by": "org",
    "add": "2026-12-22",
-   "chk": "2026-12-22",
+   "chk": "2026-12-29",
    "h": []
   },
   {
@@ -3534,12 +3540,13 @@
    "p": "Κεντρική Μακεδονία",
    "o": "Δήμος Σερρών",
    "src": [
-    "https://www.serres.gr/wp-content/uploads/2026/12/%CE%A0%CF%81%CF%8C%CE%B3%CF%81%CE%B1%CE%BC%CE%BC%CE%B1-%CE%A0%CE%BF%CE%BB%CE%B9%CF%84%CE%B5%CE%AF%CE%B1-%CF%84%CF%89%CE%BD-%CE%95%CF%85%CF%87%CF%8E%CE%BD-2026-2027.pdf"
+    "https://www.serres.gr/wp-content/uploads/2026/12/%CE%A0%CF%81%CF%8C%CE%B3%CF%81%CE%B1%CE%BC%CE%BC%CE%B1-%CE%A0%CE%BF%CE%BB%CE%B9%CF%84%CE%B5%CE%AF%CE%B1-%CF%84%CF%89%CE%BD-%CE%95%CF%85%CF%87%CF%8E%CE%BD-2026-2027.pdf",
+    "https://www.serres.gr/to-analytiko-programma-tis-politeias-ton-eychon-2/"
    ],
    "st": "ok",
    "by": "org",
    "add": "2026-12-15",
-   "chk": "2026-12-22",
+   "chk": "2026-12-29",
    "h": []
   },
   {
@@ -3597,12 +3604,13 @@
    "p": "Κεντρική Μακεδονία",
    "o": "Δήμος Σερρών",
    "src": [
-    "https://www.serres.gr/wp-content/uploads/2026/12/%CE%A0%CF%81%CF%8C%CE%B3%CF%81%CE%B1%CE%BC%CE%BC%CE%B1-%CE%A0%CE%BF%CE%BB%CE%B9%CF%84%CE%B5%CE%AF%CE%B1-%CF%84%CF%89%CE%BD-%CE%95%CF%85%CF%87%CF%8E%CE%BD-2026-2027.pdf"
+    "https://www.serres.gr/wp-content/uploads/2026/12/%CE%A0%CF%81%CF%8C%CE%B3%CF%81%CE%B1%CE%BC%CE%BC%CE%B1-%CE%A0%CE%BF%CE%BB%CE%B9%CF%84%CE%B5%CE%AF%CE%B1-%CF%84%CF%89%CE%BD-%CE%95%CF%85%CF%87%CF%8E%CE%BD-2026-2027.pdf",
+    "https://www.serres.gr/to-analytiko-programma-tis-politeias-ton-eychon-2/"
    ],
    "st": "ok",
    "by": "org",
    "add": "2026-12-15",
-   "chk": "2026-12-22",
+   "chk": "2026-12-29",
    "h": []
   },
   {
