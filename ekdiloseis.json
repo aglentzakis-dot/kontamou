@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "source": "Δημόσιες πηγές (Δήμοι, σύλλογοι, ανοιχτά δεδομένα) — με δικά μας λόγια και σύνδεσμο προς την πηγή",
  "items": [
   {
@@ -544,28 +544,6 @@
    "h": []
   },
   {
-   "id": "synavl-athina-20261219",
-   "c": "synavl",
-   "s": "2026-12-19",
-   "lat": 37.9842,
-   "lng": 23.7519,
-   "t": "Δωρεάν απογευματινές χορωδιακές συναυλίες με κάλαντα στο Φουαγιέ των Μουσών",
-   "v": "Αθήνα",
-   "d": "Δήμος Αθηναίων",
-   "pe": "Κεντρικός Τομέας Αθηνών",
-   "p": "Αττική",
-   "o": "Μέγαρο Μουσικής Αθηνών",
-   "e": "2026-12-29",
-   "src": [
-    "https://www.megaron.gr/christougenna-sto-megaro-2026-2027/"
-   ],
-   "st": "ok",
-   "by": "org",
-   "add": "2026-12-07",
-   "chk": "2026-12-21",
-   "h": []
-  },
-  {
    "id": "synavl-arta-20261219",
    "c": "synavl",
    "s": "2026-12-19T10:00",
@@ -742,50 +720,6 @@
    "h": []
   },
   {
-   "id": "paidikes-serres-20261225",
-   "c": "paidikes",
-   "s": "2026-12-25T18:00",
-   "lat": 41.09109,
-   "lng": 23.5501,
-   "t": "Μουσικοθεατρικές παραστάσεις με μαριονέτες «Στιγμές Αγάπης» στο θεματικό πάρκο",
-   "v": "Σέρρες",
-   "d": "Δήμος Σερρών",
-   "pe": "Σέρρες",
-   "p": "Κεντρική Μακεδονία",
-   "o": "Δήμος Σερρών",
-   "e": "2026-12-29",
-   "src": [
-    "https://www.serres.gr/wp-content/uploads/2026/12/%CE%A0%CF%81%CF%8C%CE%B3%CF%81%CE%B1%CE%BC%CE%BC%CE%B1-%CE%A0%CE%BF%CE%BB%CE%B9%CF%84%CE%B5%CE%AF%CE%B1-%CF%84%CF%89%CE%BD-%CE%95%CF%85%CF%87%CF%8E%CE%BD-2026-2027.pdf"
-   ],
-   "st": "ok",
-   "by": "org",
-   "add": "2026-12-22",
-   "chk": "2026-12-22",
-   "h": []
-  },
-  {
-   "id": "athlit-serres-20261227",
-   "c": "athlit",
-   "s": "2026-12-27T17:00",
-   "lat": 41.09109,
-   "lng": 23.5501,
-   "t": "Χριστουγεννιάτικο τουρνουά μπάσκετ στο Δημοτικό Αθλητικό Κέντρο Σερρών",
-   "v": "Σέρρες",
-   "d": "Δήμος Σερρών",
-   "pe": "Σέρρες",
-   "p": "Κεντρική Μακεδονία",
-   "o": "Δήμος Σερρών",
-   "e": "2026-12-29",
-   "src": [
-    "https://www.serres.gr/wp-content/uploads/2026/12/%CE%A0%CF%81%CF%8C%CE%B3%CF%81%CE%B1%CE%BC%CE%BC%CE%B1-%CE%A0%CE%BF%CE%BB%CE%B9%CF%84%CE%B5%CE%AF%CE%B1-%CF%84%CF%89%CE%BD-%CE%95%CF%85%CF%87%CF%8E%CE%BD-2026-2027.pdf"
-   ],
-   "st": "ok",
-   "by": "org",
-   "add": "2026-12-22",
-   "chk": "2026-12-22",
-   "h": []
-  },
-  {
    "id": "synavl-athina-20261229",
    "c": "synavl",
    "s": "2026-12-29",
@@ -805,27 +739,6 @@
    "by": "org",
    "add": "2026-12-07",
    "chk": "2026-12-21",
-   "h": []
-  },
-  {
-   "id": "synavl-thessaloniki-20261229",
-   "c": "synavl",
-   "s": "2026-12-29",
-   "lat": 40.59812,
-   "lng": 22.94789,
-   "t": "Χριστουγεννιάτικη συναυλία λυρικού τραγουδιού «Bel Canto Christmas» στο Μέγαρο Μουσικής",
-   "v": "Θεσσαλονίκη",
-   "d": "Δήμος Θεσσαλονίκης",
-   "pe": "Θεσσαλονίκη",
-   "p": "Κεντρική Μακεδονία",
-   "o": "Intershow",
-   "src": [
-    "https://www.tch.gr/"
-   ],
-   "st": "ok",
-   "by": "auto",
-   "add": "2026-12-22",
-   "chk": "2026-12-22",
    "h": []
   },
   {
@@ -851,70 +764,6 @@
    "h": []
   },
   {
-   "id": "ethelont-serres-20261229",
-   "c": "ethelont",
-   "s": "2026-12-29T11:00",
-   "lat": 41.09109,
-   "lng": 23.5501,
-   "t": "Φιλανθρωπική δράση «Γίνε Άη Βασίλης για ένα παιδί» με συλλογή δώρων στο Κέντρο Τέχνης και Πολιτισμού",
-   "v": "Σέρρες",
-   "d": "Δήμος Σερρών",
-   "pe": "Σέρρες",
-   "p": "Κεντρική Μακεδονία",
-   "o": "Δήμος Σερρών",
-   "src": [
-    "https://www.serres.gr/wp-content/uploads/2026/12/%CE%A0%CF%81%CF%8C%CE%B3%CF%81%CE%B1%CE%BC%CE%BC%CE%B1-%CE%A0%CE%BF%CE%BB%CE%B9%CF%84%CE%B5%CE%AF%CE%B1-%CF%84%CF%89%CE%BD-%CE%95%CF%85%CF%87%CF%8E%CE%BD-2026-2027.pdf"
-   ],
-   "st": "ok",
-   "by": "org",
-   "add": "2026-12-22",
-   "chk": "2026-12-22",
-   "h": []
-  },
-  {
-   "id": "paidikes-irakleio-20261229",
-   "c": "paidikes",
-   "s": "2026-12-29T11:00",
-   "lat": 35.33883,
-   "lng": 25.13338,
-   "t": "Χριστουγεννιάτικο κυνήγι θησαυρού για παιδιά 7–12 ετών στη Βικελαία (με κράτηση θέσης)",
-   "v": "Ηράκλειο",
-   "d": "Δήμος Ηρακλείου",
-   "pe": "Ηράκλειο",
-   "p": "Κρήτη",
-   "o": "Δήμος Ηρακλείου",
-   "src": [
-    "https://www.heraklion.gr/sto-karouzel-tou-parkou-georgiadi-me-tous-mikrous-mathites-tou-a-kentrou-proscholikis-agogis-o-dimarchos-irakleiou-oles-oi-ekdiloseis-gia-ta-christougenna-stin-poli-2026/",
-    "https://www.heraklionculture.gr/xmas-in-heraklion-2026/"
-   ],
-   "st": "ok",
-   "by": "org",
-   "add": "2026-12-20",
-   "chk": "2026-12-20",
-   "h": []
-  },
-  {
-   "id": "paidikes-souda-20261229",
-   "c": "paidikes",
-   "s": "2026-12-29T11:00",
-   "lat": 35.48825,
-   "lng": 24.07397,
-   "t": "Θεατρικό εργαστήρι για παιδιά στην Παιδική Βιβλιοθήκη Σούδας",
-   "v": "Σούδα",
-   "d": "Δήμος Χανίων",
-   "pe": "Χανιά",
-   "p": "Κρήτη",
-   "o": "Δήμος Χανίων",
-   "src": [
-    "https://www.chania.gr/enimerosi/chaniamas-me-dekades-ekdiloseis-giortazoun-ta-christougenna-kai-tin-protochronia-ta-chania-to-eortastiko-programma-tou-dimou-chanion/"
-   ],
-   "st": "ok",
-   "by": "org",
-   "add": "2026-11-29",
-   "chk": "2026-12-13",
-   "h": []
-  },
-  {
    "id": "paidikes-alexandroupoli-20261229",
    "c": "paidikes",
    "s": "2026-12-29T17:00",
@@ -933,49 +782,6 @@
    "by": "auto",
    "add": "2026-12-15",
    "chk": "2026-12-15",
-   "h": []
-  },
-  {
-   "id": "paidikes-irakleio-20261229-2",
-   "c": "paidikes",
-   "s": "2026-12-29T17:00",
-   "lat": 35.33576,
-   "lng": 25.13816,
-   "t": "Γιορτινή μουσική για παιδιά από την ομάδα Kultur Multur στο Πάρκο Γεωργιάδη",
-   "v": "Ηράκλειο",
-   "d": "Δήμος Ηρακλείου",
-   "pe": "Ηράκλειο",
-   "p": "Κρήτη",
-   "o": "Δήμος Ηρακλείου",
-   "src": [
-    "https://www.heraklion.gr/sto-karouzel-tou-parkou-georgiadi-me-tous-mikrous-mathites-tou-a-kentrou-proscholikis-agogis-o-dimarchos-irakleiou-oles-oi-ekdiloseis-gia-ta-christougenna-stin-poli-2026/",
-    "https://www.heraklionculture.gr/xmas-in-heraklion-2026/"
-   ],
-   "st": "ok",
-   "by": "org",
-   "add": "2026-12-20",
-   "chk": "2026-12-20",
-   "h": []
-  },
-  {
-   "id": "paidikes-xanthi-20261229",
-   "c": "paidikes",
-   "s": "2026-12-29T18:00",
-   "lat": 41.13643,
-   "lng": 24.88811,
-   "t": "Καραγκιόζης: «Το πηγάδι των καλικάντζαρων» στο Δημοτικό Αμφιθέατρο",
-   "v": "Ξάνθη",
-   "d": "Δήμος Ξάνθης",
-   "pe": "Ξάνθη",
-   "p": "Ανατολική Μακεδονία και Θράκη",
-   "o": "Δήμος Ξάνθης",
-   "src": [
-    "https://www.cityofxanthi.gr/enimerosi/nea/press/christougenna-sten-xanthe-to-programma-ton-eortastikon-ekdeloseon"
-   ],
-   "st": "ok",
-   "by": "org",
-   "add": "2026-12-15",
-   "chk": "2026-12-29",
    "h": []
   },
   {
@@ -998,197 +804,6 @@
    "by": "auto",
    "add": "2026-12-17",
    "chk": "2026-12-17",
-   "h": []
-  },
-  {
-   "id": "synavl-irakleio-20261229",
-   "c": "synavl",
-   "s": "2026-12-29T18:00",
-   "lat": 35.3382,
-   "lng": 25.137,
-   "t": "Συναυλία των παιδικών και νεανικών χορωδιών του Ωδείου Κρήτης στην Πλατεία Ελευθερίας",
-   "v": "Ηράκλειο",
-   "d": "Δήμος Ηρακλείου",
-   "pe": "Ηράκλειο",
-   "p": "Κρήτη",
-   "o": "Δήμος Ηρακλείου",
-   "src": [
-    "https://www.heraklion.gr/sto-karouzel-tou-parkou-georgiadi-me-tous-mikrous-mathites-tou-a-kentrou-proscholikis-agogis-o-dimarchos-irakleiou-oles-oi-ekdiloseis-gia-ta-christougenna-stin-poli-2026/",
-    "https://www.heraklionculture.gr/xmas-in-heraklion-2026/"
-   ],
-   "st": "ok",
-   "by": "org",
-   "add": "2026-12-20",
-   "chk": "2026-12-20",
-   "h": []
-  },
-  {
-   "id": "festival-feres-20261229",
-   "c": "festival",
-   "s": "2026-12-29T19:00",
-   "lat": 40.89124,
-   "lng": 26.16273,
-   "t": "Φεστιβάλ βόειου κρέατος και ρυζιού",
-   "v": "Φέρες",
-   "d": "Δήμος Αλεξανδρούπολης",
-   "pe": "Έβρος",
-   "p": "Ανατολική Μακεδονία και Θράκη",
-   "o": "Σύλλογος «Μαρίτσα»",
-   "src": [
-    "https://events.alexpolis.gr/"
-   ],
-   "st": "ok",
-   "by": "auto",
-   "add": "2026-12-15",
-   "chk": "2026-12-15",
-   "h": []
-  },
-  {
-   "id": "glenti-peristeri-20261229",
-   "c": "glenti",
-   "s": "2026-12-29T19:00",
-   "lat": 38.015,
-   "lng": 23.6915,
-   "t": "«Πάμε πανηγύρι»: γιορτινό γλέντι με τη Βούλα Ρεφενέ",
-   "v": "Περιστέρι",
-   "d": "Δήμος Περιστερίου",
-   "pe": "Δυτικός Τομέας Αθηνών",
-   "p": "Αττική",
-   "o": "Δήμος Περιστερίου",
-   "src": [
-    "https://www.peristeri.gr/32959/to-peristeri-giortazei-ta-christoygenna-me-ena-ploysio-programma-ekdiloseon/"
-   ],
-   "st": "ok",
-   "by": "auto",
-   "add": "2026-12-21",
-   "chk": "2026-12-21",
-   "h": []
-  },
-  {
-   "id": "paidikes-farsala-20261229",
-   "c": "paidikes",
-   "s": "2026-12-29T19:00",
-   "lat": 39.29898,
-   "lng": 22.38593,
-   "t": "Για γονείς: οικογενειακή χριστουγεννιάτικη περιπέτεια στο Πολιτιστικό Κέντρο Φαρσάλων",
-   "v": "Φάρσαλα",
-   "d": "Δήμος Φαρσάλων",
-   "pe": "Λάρισα",
-   "p": "Θεσσαλία",
-   "o": "Δήμος Φαρσάλων",
-   "src": [
-    "https://dimosfarsalon.gr/%CE%B7-%CF%87%CF%81%CE%B9%CF%83%CF%84%CE%AF%CE%BD%CE%B1-%CF%83%CE%AC%CE%BB%CF%84%CE%B7-%CE%B1%CE%BD%CE%AC%CE%B2%CE%B5%CE%B9-%CF%84%CE%BF-%CF%87%CF%81%CE%B9%CF%83%CF%84%CE%BF%CF%85%CE%B3%CE%B5%CE%BD/"
-   ],
-   "st": "ok",
-   "by": "org",
-   "add": "2026-12-03",
-   "chk": "2026-12-17",
-   "h": []
-  },
-  {
-   "id": "synavl-irakleio-20261229-2",
-   "c": "synavl",
-   "s": "2026-12-29T19:00",
-   "lat": 35.3382,
-   "lng": 25.137,
-   "t": "Η χορωδία «Ιωνία Αηδών» σε τραγούδια Ελλήνων συνθετών στην Πλατεία Ελευθερίας",
-   "v": "Ηράκλειο",
-   "d": "Δήμος Ηρακλείου",
-   "pe": "Ηράκλειο",
-   "p": "Κρήτη",
-   "o": "Δήμος Ηρακλείου",
-   "src": [
-    "https://www.heraklion.gr/sto-karouzel-tou-parkou-georgiadi-me-tous-mikrous-mathites-tou-a-kentrou-proscholikis-agogis-o-dimarchos-irakleiou-oles-oi-ekdiloseis-gia-ta-christougenna-stin-poli-2026/",
-    "https://www.heraklionculture.gr/xmas-in-heraklion-2026/"
-   ],
-   "st": "ok",
-   "by": "org",
-   "add": "2026-12-20",
-   "chk": "2026-12-20",
-   "h": []
-  },
-  {
-   "id": "synavl-larisa-20261229",
-   "c": "synavl",
-   "s": "2026-12-29T19:30",
-   "lat": 39.63674,
-   "lng": 22.41662,
-   "t": "Βραδιά τζαζ στον πεζόδρομο Παπαναστασίου",
-   "v": "Λάρισα",
-   "d": "Δήμος Λαρισαίων",
-   "pe": "Λάρισα",
-   "p": "Θεσσαλία",
-   "o": "Δήμος Λαρισαίων",
-   "src": [
-    "https://www.larissa.gov.gr/se-eortastikous-rythmous-i-larisa-plithos-ekdiloseon-se-enan-mina-gemato-fos-mousiki-kai-monadikes-ekplixeis/"
-   ],
-   "st": "ok",
-   "by": "auto",
-   "add": "2026-12-17",
-   "chk": "2026-12-17",
-   "h": []
-  },
-  {
-   "id": "synavl-irakleio-20261229-3",
-   "c": "synavl",
-   "s": "2026-12-29T20:00",
-   "lat": 35.3382,
-   "lng": 25.137,
-   "t": "Βραδιά σόουλ, φανκ, ντίσκο και ροκ με τους Bats In The House στην Πλατεία Ελευθερίας",
-   "v": "Ηράκλειο",
-   "d": "Δήμος Ηρακλείου",
-   "pe": "Ηράκλειο",
-   "p": "Κρήτη",
-   "o": "Δήμος Ηρακλείου",
-   "src": [
-    "https://www.heraklionculture.gr/xmas-in-heraklion-2026/"
-   ],
-   "st": "ok",
-   "by": "org",
-   "add": "2026-12-20",
-   "chk": "2026-12-20",
-   "h": []
-  },
-  {
-   "id": "synavl-serres-20261229",
-   "c": "synavl",
-   "s": "2026-12-29T20:00",
-   "lat": 41.09109,
-   "lng": 23.5501,
-   "t": "Συναυλία με το συγκρότημα «Feed my Daemons» στην πλατεία Κρονίου",
-   "v": "Σέρρες",
-   "d": "Δήμος Σερρών",
-   "pe": "Σέρρες",
-   "p": "Κεντρική Μακεδονία",
-   "o": "Δήμος Σερρών",
-   "src": [
-    "https://www.serres.gr/wp-content/uploads/2026/12/%CE%A0%CF%81%CF%8C%CE%B3%CF%81%CE%B1%CE%BC%CE%BC%CE%B1-%CE%A0%CE%BF%CE%BB%CE%B9%CF%84%CE%B5%CE%AF%CE%B1-%CF%84%CF%89%CE%BD-%CE%95%CF%85%CF%87%CF%8E%CE%BD-2026-2027.pdf"
-   ],
-   "st": "ok",
-   "by": "org",
-   "add": "2026-12-15",
-   "chk": "2026-12-22",
-   "h": []
-  },
-  {
-   "id": "synavl-markopoulo-20261229",
-   "c": "synavl",
-   "s": "2026-12-29T20:30",
-   "lat": 37.8846,
-   "lng": 23.9289,
-   "t": "«Νύχτα των Κεριών» με ζωντανή μουσική στο Πολιτιστικό Κέντρο Μαρκοπούλου",
-   "v": "Μαρκόπουλο Μεσογαίας",
-   "d": "Δήμος Μαρκοπούλου Μεσογαίας",
-   "pe": "Ανατολική Αττική",
-   "p": "Αττική",
-   "o": "Δήμος Μαρκοπούλου Μεσογαίας",
-   "src": [
-    "https://www.markopoulo.gr/2026/12/02/giorti-se-kathe-geitonia-ta-christoygenna-2026-ston-dimo-markopoyloy-mesogaias/"
-   ],
-   "st": "ok",
-   "by": "org",
-   "add": "2026-12-07",
-   "chk": "2026-12-21",
    "h": []
   },
   {
